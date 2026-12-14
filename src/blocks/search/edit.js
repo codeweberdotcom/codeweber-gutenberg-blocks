@@ -4,7 +4,6 @@
  * Two display types: form (inline) and dropdown (Bootstrap dropdown — icon only).
  * Markup only, no shortcode.
  *
- * @package CodeWeber Gutenberg Blocks
  */
 
 import { __ } from '@wordpress/i18n';
@@ -63,8 +62,9 @@ const Edit = ({ attributes, setAttributes }) => {
 			<div {...blockProps}>
 				{displayType === 'dropdown' ? (
 					<>
+						{/* eslint-disable-next-line jsx-a11y/anchor-is-valid -- preview of the front-end markup */}
 						<a className="dropdown-toggle" href="#" role="button" onClick={(e) => e.preventDefault()} aria-expanded="false" aria-label={__('Search', 'codeweber-gutenberg-blocks')}>
-							<i className="uil uil-search"></i>
+							<i className={'uil uil-search' + (attributes.iconColor ? ` text-${attributes.iconColor}` : '')}></i>
 						</a>
 						<div className="dropdown-menu dropdown-menu-end p-0" style={{ minWidth: (dropdownMinWidth && /^\d+$/.test(String(dropdownMinWidth)) ? dropdownMinWidth + 'px' : dropdownMinWidth) || '320px' }}>
 							{formContent}

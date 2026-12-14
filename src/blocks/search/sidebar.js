@@ -7,6 +7,7 @@ import { __ } from '@wordpress/i18n';
 import { PanelBody, SelectControl, TextControl } from '@wordpress/components';
 import { useEffect, useState } from '@wordpress/element';
 import apiFetch from '@wordpress/api-fetch';
+import { IconColorControl } from '../../components/icon-color/IconColorControl';
 import { PostTypesChecklist } from '../../components/post-types-checklist/PostTypesChecklist';
 
 const EXCLUDED_POST_TYPES = [
@@ -51,6 +52,7 @@ export const SearchSidebar = ({ attributes, setAttributes }) => {
 		includeTaxonomies,
 		formId,
 		formClass,
+		iconColor,
 	} = attributes;
 
 	const [postTypeOptions, setPostTypeOptions] = useState([]);
@@ -111,6 +113,12 @@ export const SearchSidebar = ({ attributes, setAttributes }) => {
 					]}
 					onChange={(value) => setAttributes({ displayType: value })}
 				/>
+				{displayType === 'dropdown' && (
+					<IconColorControl
+						value={iconColor}
+						onChange={(value) => setAttributes({ iconColor: value })}
+					/>
+				)}
 				{displayType === 'dropdown' && (
 					<TextControl
 						label={__('Dropdown min width', 'codeweber-gutenberg-blocks')}

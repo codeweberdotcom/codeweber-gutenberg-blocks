@@ -71,7 +71,8 @@ $form_html = '<div class="' . esc_attr($form_wrap_class) . '">'
 <div<?php echo $wrapper_attr; ?>>
 	<?php if ($display_type === 'dropdown') : ?>
 		<a class="dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="<?php esc_attr_e('Search', 'codeweber-gutenberg-blocks'); ?>">
-			<i class="uil uil-search"></i>
+			<?php $icon_color = isset($attributes['iconColor']) ? sanitize_html_class($attributes['iconColor']) : ''; ?>
+			<i class="uil uil-search<?php echo $icon_color !== '' ? esc_attr(' text-' . $icon_color) : ''; ?>"></i>
 		</a>
 		<div class="dropdown-menu dropdown-menu-end p-0" style="min-width: <?php echo esc_attr($dropdown_min_width); ?>;">
 			<?php echo $form_html; ?>

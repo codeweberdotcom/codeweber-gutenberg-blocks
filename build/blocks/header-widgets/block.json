@@ -25,6 +25,10 @@
     "items": {
       "type": "array",
       "default": []
+    },
+    "iconColor": {
+      "type": "string",
+      "default": ""
     }
   },
   "textdomain": "codeweber-gutenberg-blocks",

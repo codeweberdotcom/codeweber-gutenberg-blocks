@@ -19,6 +19,7 @@ import { IconPicker } from '../../components/icon/IconPicker';
 import { useState, useEffect, useRef } from '@wordpress/element';
 import { chevronUp, chevronDown } from '@wordpress/icons';
 import apiFetch from '@wordpress/api-fetch';
+import { IconColorControl } from '../../components/icon-color/IconColorControl';
 import { PostTypesChecklist } from '../../components/post-types-checklist/PostTypesChecklist';
 
 const SEARCH_EXCLUDED_POST_TYPES = ['attachment', 'wp_block', 'wp_template', 'wp_template_part', 'wp_navigation', 'nav_menu_item', 'wp_global_styles', 'wp_font_family', 'wp_font_face', 'html_blocks', 'modal', 'header', 'footer', 'page-header', 'codeweber_form', 'cw_image_hotspot'];
@@ -271,6 +272,7 @@ const HeaderWidgetsEdit = ({ attributes, setAttributes, clientId }) => {
 					<p style={{ marginBottom: 12, fontSize: 12, color: '#666' }}>
 						{__('Enable/disable and reorder elements.', 'codeweber-gutenberg-blocks')}
 					</p>
+					<IconColorControl value={attributes.iconColor} onChange={(v) => setAttributes({ iconColor: v })} />
 					{sortedItems.map((item, index) => (
 						<div
 							key={item.id}
@@ -643,7 +645,7 @@ const HeaderWidgetsEdit = ({ attributes, setAttributes, clientId }) => {
 									</div>
 								) : (
 									<a href="#" className="nav-link" onClick={(e) => e.preventDefault()}>
-										<i className={item.iconClass || (item.type === 'search' ? 'uil uil-search' : 'uil uil-info-circle')}></i>
+										<i className={(item.iconClass || (item.type === 'search' ? 'uil uil-search' : 'uil uil-info-circle')) + (attributes.iconColor ? ` text-${attributes.iconColor}` : '')}></i>
 									</a>
 								)}
 							</div>

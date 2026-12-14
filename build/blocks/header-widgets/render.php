@@ -23,6 +23,10 @@ usort($enabled, function ($a, $b) {
 	return ($a['order'] ?? 0) - ($b['order'] ?? 0);
 });
 
+// Цвет значков: пусто — цвет ссылок темы
+$icon_color = isset($attributes['iconColor']) ? sanitize_html_class($attributes['iconColor']) : '';
+$icon_color_class = $icon_color !== '' ? ' text-' . $icon_color : '';
+
 $html = '';
 $custom_offcanvas_index = 0;
 foreach ($enabled as $item) {
@@ -62,14 +66,14 @@ foreach ($enabled as $item) {
 			$dropdown_min = isset($item['dropdownMinWidth']) && $item['dropdownMinWidth'] !== '' ? $item['dropdownMinWidth'] : '320';
 			$dropdown_min = is_numeric($dropdown_min) ? (int) $dropdown_min . 'px' : $dropdown_min;
 			$dropdown_block = '<div class="dropdown cwgb-search-block">'
-				. '<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="' . esc_attr__('Search', 'codeweber-gutenberg-blocks') . '"><i class="' . esc_attr($icon_class) . '"></i></a>'
+				. '<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="' . esc_attr__('Search', 'codeweber-gutenberg-blocks') . '"><i class="' . esc_attr($icon_class . $icon_color_class) . '"></i></a>'
 				. '<div class="dropdown-menu dropdown-menu-end p-0" style="min-width:' . esc_attr($dropdown_min) . ';">' . $form_inner . '</div></div>';
 			$html .= '<li class="' . $item_class . '">' . $dropdown_block . '</li>';
 		} elseif ($search_display === 'inline') {
 			$html .= '<li class="' . $item_class . '"><div class="cwgb-search-block inline">' . $form_inner . '</div></li>';
 		} else {
 			$aria_label = !empty($item['ariaLabel']) ? $item['ariaLabel'] : __('Search', 'codeweber-gutenberg-blocks');
-			$link = '<a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvas-search" aria-label="' . esc_attr($aria_label) . '"><i class="' . esc_attr($icon_class) . '"></i></a>';
+			$link = '<a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvas-search" aria-label="' . esc_attr($aria_label) . '"><i class="' . esc_attr($icon_class . $icon_color_class) . '"></i></a>';
 			$html .= '<li class="' . $item_class . '">' . $link . '</li>';
 		}
 	} elseif (in_array($type, ['offcanvas-info', 'custom-offcanvas', 'offcanvas-toggle'], true)) {
@@ -88,7 +92,7 @@ foreach ($enabled as $item) {
 		if (strpos($target, '#') === 0) {
 			$target = substr($target, 1);
 		}
-		$link = '<a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#' . esc_attr($target) . '" aria-label="' . esc_attr($aria_label) . '"><i class="' . esc_attr($icon_class) . '"></i></a>';
+		$link = '<a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#' . esc_attr($target) . '" aria-label="' . esc_attr($aria_label) . '"><i class="' . esc_attr($icon_class . $icon_color_class) . '"></i></a>';
 		$html .= '<li class="' . $item_class . '">' . $link . '</li>';
 	}
 }

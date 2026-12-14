@@ -82,6 +82,10 @@
 		"formClass": {
 			"type": "string",
 			"default": ""
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
 		}
 	},
 	"textdomain": "codeweber-gutenberg-blocks",

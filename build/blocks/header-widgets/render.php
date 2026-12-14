@@ -48,6 +48,7 @@ foreach ($enabled as $item) {
 		$term = $item['term'] ?? '';
 		$include_taxonomies = $item['includeTaxonomies'] ?? 'false';
 		$search_taxonomies = $item['searchTaxonomies'] ?? '';
+		$show_taxonomy_post_type = $item['showTaxonomyPostType'] ?? 'false';
 		$form_id = isset($item['formId']) && $item['formId'] !== '' ? $item['formId'] : 'search-form-hw-' . uniqid('');
 		$form_class = $item['formClass'] ?? '';
 		$form_wrap = trim('position-relative ' . $form_class);
@@ -62,6 +63,7 @@ foreach ($enabled as $item) {
 			. ' data-term="' . esc_attr($term) . '"'
 			. ' data-include-taxonomies="' . esc_attr($include_taxonomies) . '"'
 			. ' data-search-taxonomies="' . esc_attr($search_taxonomies) . '"'
+			. ' data-show-taxonomy-post-type="' . esc_attr($show_taxonomy_post_type) . '"'
 			. ' data-show-excerpt="' . esc_attr($show_excerpt) . '"></form></div>';
 
 		if ($search_display === 'dropdown') {

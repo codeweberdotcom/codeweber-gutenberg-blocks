@@ -52,6 +52,7 @@ export const SearchSidebar = ({ attributes, setAttributes }) => {
 		term,
 		includeTaxonomies,
 		searchTaxonomies,
+		showTaxonomyPostType,
 		formId,
 		formClass,
 		iconColor,
@@ -188,6 +189,22 @@ export const SearchSidebar = ({ attributes, setAttributes }) => {
 						value={searchTaxonomies}
 						onChange={(value) =>
 							setAttributes({ searchTaxonomies: value })
+						}
+					/>
+				)}
+				{includeTaxonomies === 'true' && (
+					<SelectControl
+						label={__(
+							'Show post type in taxonomy headings',
+							'codeweber-gutenberg-blocks'
+						)}
+						value={showTaxonomyPostType || 'false'}
+						options={[
+							{ value: 'false', label: __('No', 'codeweber-gutenberg-blocks') },
+							{ value: 'true', label: __('Yes', 'codeweber-gutenberg-blocks') },
+						]}
+						onChange={(value) =>
+							setAttributes({ showTaxonomyPostType: value })
 						}
 					/>
 				)}

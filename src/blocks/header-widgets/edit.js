@@ -341,6 +341,7 @@ const HeaderWidgetsEdit = ({ attributes, setAttributes, clientId }) => {
 													<TextControl label={__('Term slug', 'codeweber-gutenberg-blocks')} value={item.term ?? ''} onChange={(v) => updateItem(item.id, { term: v })} />
 													<SelectControl label={__('Include taxonomies', 'codeweber-gutenberg-blocks')} value={item.includeTaxonomies ?? 'false'} options={[{ value: 'false', label: __('No', 'codeweber-gutenberg-blocks') }, { value: 'true', label: __('Yes', 'codeweber-gutenberg-blocks') }]} onChange={(v) => updateItem(item.id, { includeTaxonomies: v })} />
 													{item.includeTaxonomies === 'true' && <TaxonomiesChecklist value={item.searchTaxonomies} onChange={(v) => updateItem(item.id, { searchTaxonomies: v })} />}
+													{item.includeTaxonomies === 'true' && <SelectControl label={__('Show post type in taxonomy headings', 'codeweber-gutenberg-blocks')} value={item.showTaxonomyPostType ?? 'false'} options={[{ value: 'false', label: __('No', 'codeweber-gutenberg-blocks') }, { value: 'true', label: __('Yes', 'codeweber-gutenberg-blocks') }]} onChange={(v) => updateItem(item.id, { showTaxonomyPostType: v })} />}
 													<TextControl label={__('Form ID', 'codeweber-gutenberg-blocks')} value={item.formId ?? ''} help={__('Leave empty for auto.', 'codeweber-gutenberg-blocks')} onChange={(v) => updateItem(item.id, { formId: v })} />
 													<TextControl label={__('Form wrapper class', 'codeweber-gutenberg-blocks')} value={item.formClass ?? ''} onChange={(v) => updateItem(item.id, { formClass: v })} />
 												</>

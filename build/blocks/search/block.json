@@ -79,6 +79,10 @@
       "type": "string",
       "default": ""
     },
+    "showTaxonomyPostType": {
+      "type": "string",
+      "default": "false"
+    },
     "formId": {
       "type": "string",
       "default": ""

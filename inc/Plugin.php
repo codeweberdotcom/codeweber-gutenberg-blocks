@@ -28,6 +28,7 @@ class Plugin {
 
 		// Enqueue global editor styles
 		add_action('enqueue_block_editor_assets', __CLASS__ . '::enqueueEditorGlobalStyles');
+		add_action('enqueue_block_editor_assets', __CLASS__ . '::passSearchTaxonomiesToEditor');
 
 		// Inject editor styles into iframe (for WP 6.3+ iframed editor)
 		add_filter('block_editor_settings_all', __CLASS__ . '::addEditorGlobalStylesToSettings', 10, 2);
@@ -197,6 +198,22 @@ class Plugin {
 	public static function initLoadMoreAPI(): void {
 		// Initialize Load More API
 		$api = new LoadMoreAPI();
+	}
+
+	/**
+	 * Search and Header Widgets blocks: list of searchable taxonomies for the editor.
+	 * Runs late, so every post type and taxonomy is already registered.
+	 */
+	public static function passSearchTaxonomiesToEditor() {
+		if (!function_exists('codeweber_search_get_taxonomies')) {
+			return;
+		}
+
+		wp_add_inline_script(
+			'wp-blocks',
+			'window.cwgbSearchTaxonomies = ' . wp_json_encode(codeweber_search_get_taxonomies()) . ';',
+			'before'
+		);
 	}
 
 	/**

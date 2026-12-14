@@ -9,6 +9,7 @@ import { useEffect, useState } from '@wordpress/element';
 import apiFetch from '@wordpress/api-fetch';
 import { IconColorControl } from '../../components/icon-color/IconColorControl';
 import { PostTypesChecklist } from '../../components/post-types-checklist/PostTypesChecklist';
+import { TaxonomiesChecklist } from '../../components/taxonomies-checklist/TaxonomiesChecklist';
 
 const EXCLUDED_POST_TYPES = [
 	'attachment',
@@ -50,6 +51,7 @@ export const SearchSidebar = ({ attributes, setAttributes }) => {
 		taxonomy,
 		term,
 		includeTaxonomies,
+		searchTaxonomies,
 		formId,
 		formClass,
 		iconColor,
@@ -181,6 +183,14 @@ export const SearchSidebar = ({ attributes, setAttributes }) => {
 					]}
 					onChange={(value) => setAttributes({ includeTaxonomies: value })}
 				/>
+				{includeTaxonomies === 'true' && (
+					<TaxonomiesChecklist
+						value={searchTaxonomies}
+						onChange={(value) =>
+							setAttributes({ searchTaxonomies: value })
+						}
+					/>
+				)}
 				<TextControl
 					label={__('Form ID', 'codeweber-gutenberg-blocks')}
 					value={formId || ''}

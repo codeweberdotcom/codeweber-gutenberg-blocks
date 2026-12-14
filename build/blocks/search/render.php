@@ -31,6 +31,7 @@ $show_excerpt  = isset($attributes['showExcerpt']) ? $attributes['showExcerpt'] 
 $taxonomy      = isset($attributes['taxonomy']) ? $attributes['taxonomy'] : '';
 $term          = isset($attributes['term']) ? $attributes['term'] : '';
 $include_taxonomies = isset($attributes['includeTaxonomies']) ? $attributes['includeTaxonomies'] : 'false';
+$search_taxonomies = isset($attributes['searchTaxonomies']) ? $attributes['searchTaxonomies'] : '';
 $dropdown_min_width = isset($attributes['dropdownMinWidth']) && $attributes['dropdownMinWidth'] !== '' ? $attributes['dropdownMinWidth'] : '320';
 $dropdown_min_width = is_numeric($dropdown_min_width) ? (int) $dropdown_min_width . 'px' : $dropdown_min_width;
 $form_id_attr  = isset($attributes['formId']) && $attributes['formId'] !== '' ? $attributes['formId'] : 'search-form-' . uniqid('');
@@ -64,6 +65,7 @@ $form_html = '<div class="' . esc_attr($form_wrap_class) . '">'
 	. ' data-taxonomy="' . esc_attr($taxonomy) . '"'
 	. ' data-term="' . esc_attr($term) . '"'
 	. ' data-include-taxonomies="' . esc_attr($include_taxonomies) . '"'
+	. ' data-search-taxonomies="' . esc_attr($search_taxonomies) . '"'
 	. ' data-show-excerpt="' . esc_attr($show_excerpt) . '">'
 	. '</form></div>';
 

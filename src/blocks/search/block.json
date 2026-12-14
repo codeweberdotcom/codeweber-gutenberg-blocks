@@ -75,6 +75,10 @@
 			"type": "string",
 			"default": "false"
 		},
+		"searchTaxonomies": {
+			"type": "string",
+			"default": ""
+		},
 		"formId": {
 			"type": "string",
 			"default": ""

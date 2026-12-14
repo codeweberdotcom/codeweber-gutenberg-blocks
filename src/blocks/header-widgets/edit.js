@@ -21,6 +21,7 @@ import { chevronUp, chevronDown } from '@wordpress/icons';
 import apiFetch from '@wordpress/api-fetch';
 import { IconColorControl } from '../../components/icon-color/IconColorControl';
 import { PostTypesChecklist } from '../../components/post-types-checklist/PostTypesChecklist';
+import { TaxonomiesChecklist } from '../../components/taxonomies-checklist/TaxonomiesChecklist';
 
 const SEARCH_EXCLUDED_POST_TYPES = ['attachment', 'wp_block', 'wp_template', 'wp_template_part', 'wp_navigation', 'nav_menu_item', 'wp_global_styles', 'wp_font_family', 'wp_font_face', 'html_blocks', 'modal', 'header', 'footer', 'page-header', 'codeweber_form', 'cw_image_hotspot'];
 const SEARCH_EXCLUDED_NAME_PATTERNS = ['элементы меню', 'меню навигации', 'модальные окна', 'modal', 'html блоки', 'html blocks', 'формы', 'forms', 'image hotspot', 'hotspot', 'hotspots'];
@@ -339,6 +340,7 @@ const HeaderWidgetsEdit = ({ attributes, setAttributes, clientId }) => {
 													<TextControl label={__('Taxonomy', 'codeweber-gutenberg-blocks')} value={item.taxonomy ?? ''} onChange={(v) => updateItem(item.id, { taxonomy: v })} />
 													<TextControl label={__('Term slug', 'codeweber-gutenberg-blocks')} value={item.term ?? ''} onChange={(v) => updateItem(item.id, { term: v })} />
 													<SelectControl label={__('Include taxonomies', 'codeweber-gutenberg-blocks')} value={item.includeTaxonomies ?? 'false'} options={[{ value: 'false', label: __('No', 'codeweber-gutenberg-blocks') }, { value: 'true', label: __('Yes', 'codeweber-gutenberg-blocks') }]} onChange={(v) => updateItem(item.id, { includeTaxonomies: v })} />
+													{item.includeTaxonomies === 'true' && <TaxonomiesChecklist value={item.searchTaxonomies} onChange={(v) => updateItem(item.id, { searchTaxonomies: v })} />}
 													<TextControl label={__('Form ID', 'codeweber-gutenberg-blocks')} value={item.formId ?? ''} help={__('Leave empty for auto.', 'codeweber-gutenberg-blocks')} onChange={(v) => updateItem(item.id, { formId: v })} />
 													<TextControl label={__('Form wrapper class', 'codeweber-gutenberg-blocks')} value={item.formClass ?? ''} onChange={(v) => updateItem(item.id, { formClass: v })} />
 												</>

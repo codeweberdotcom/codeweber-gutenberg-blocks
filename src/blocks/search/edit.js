@@ -24,6 +24,7 @@ const Edit = ({ attributes, setAttributes }) => {
 		taxonomy,
 		term,
 		includeTaxonomies,
+		searchTaxonomies,
 		formId,
 		formClass,
 	} = attributes;
@@ -48,6 +49,7 @@ const Edit = ({ attributes, setAttributes }) => {
 					data-taxonomy={taxonomy}
 					data-term={term}
 					data-include-taxonomies={includeTaxonomies}
+					data-search-taxonomies={searchTaxonomies}
 					data-show-excerpt={showExcerpt}
 				/>
 			</form>

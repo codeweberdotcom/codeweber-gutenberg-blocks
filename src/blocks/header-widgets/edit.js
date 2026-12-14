@@ -19,6 +19,7 @@ import { IconPicker } from '../../components/icon/IconPicker';
 import { useState, useEffect, useRef } from '@wordpress/element';
 import { chevronUp, chevronDown } from '@wordpress/icons';
 import apiFetch from '@wordpress/api-fetch';
+import { PostTypesChecklist } from '../../components/post-types-checklist/PostTypesChecklist';
 
 const SEARCH_EXCLUDED_POST_TYPES = ['attachment', 'wp_block', 'wp_template', 'wp_template_part', 'wp_navigation', 'nav_menu_item', 'wp_global_styles', 'wp_font_family', 'wp_font_face', 'html_blocks', 'modal', 'header', 'footer', 'page-header', 'codeweber_form', 'cw_image_hotspot'];
 const SEARCH_EXCLUDED_NAME_PATTERNS = ['элементы меню', 'меню навигации', 'модальные окна', 'modal', 'html блоки', 'html blocks', 'формы', 'forms', 'image hotspot', 'hotspot', 'hotspots'];
@@ -330,7 +331,7 @@ const HeaderWidgetsEdit = ({ attributes, setAttributes, clientId }) => {
 														<TextControl label={__('Dropdown min width', 'codeweber-gutenberg-blocks')} value={item.dropdownMinWidth ?? '320'} onChange={(v) => updateItem(item.id, { dropdownMinWidth: v || '320' })} />
 													)}
 													<TextControl label={__('Posts per page', 'codeweber-gutenberg-blocks')} value={item.postsPerPage ?? '8'} onChange={(v) => updateItem(item.id, { postsPerPage: v })} />
-													<SelectControl label={__('Post types', 'codeweber-gutenberg-blocks')} value={item.postTypes || 'post'} options={searchPostTypeOptions.length ? searchPostTypeOptions : [{ label: __('Loading…', 'codeweber-gutenberg-blocks'), value: '' }]} onChange={(v) => updateItem(item.id, { postTypes: v || 'post' })} />
+													<PostTypesChecklist value={item.postTypes} options={searchPostTypeOptions} onChange={(v) => updateItem(item.id, { postTypes: v })} />
 													<SelectControl label={__('Search content', 'codeweber-gutenberg-blocks')} value={item.searchContent ?? 'false'} options={[{ value: 'false', label: __('No', 'codeweber-gutenberg-blocks') }, { value: 'true', label: __('Yes', 'codeweber-gutenberg-blocks') }]} onChange={(v) => updateItem(item.id, { searchContent: v })} />
 													<SelectControl label={__('Show excerpt', 'codeweber-gutenberg-blocks')} value={item.showExcerpt ?? 'false'} options={[{ value: 'false', label: __('No', 'codeweber-gutenberg-blocks') }, { value: 'true', label: __('Yes', 'codeweber-gutenberg-blocks') }]} onChange={(v) => updateItem(item.id, { showExcerpt: v })} />
 													<TextControl label={__('Taxonomy', 'codeweber-gutenberg-blocks')} value={item.taxonomy ?? ''} onChange={(v) => updateItem(item.id, { taxonomy: v })} />

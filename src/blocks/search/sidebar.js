@@ -1,13 +1,13 @@
 /**
  * Search Block - Sidebar
  *
- * @package CodeWeber Gutenberg Blocks
  */
 
 import { __ } from '@wordpress/i18n';
 import { PanelBody, SelectControl, TextControl } from '@wordpress/components';
 import { useEffect, useState } from '@wordpress/element';
 import apiFetch from '@wordpress/api-fetch';
+import { PostTypesChecklist } from '../../components/post-types-checklist/PostTypesChecklist';
 
 const EXCLUDED_POST_TYPES = [
 	'attachment',
@@ -130,16 +130,10 @@ export const SearchSidebar = ({ attributes, setAttributes }) => {
 					value={postsPerPage || '8'}
 					onChange={(value) => setAttributes({ postsPerPage: value })}
 				/>
-				<SelectControl
-					label={__('Post types', 'codeweber-gutenberg-blocks')}
-					value={postTypes || 'post'}
-					options={
-						postTypesLoading
-							? [{ label: __('Loading…', 'codeweber-gutenberg-blocks'), value: '' }]
-							: postTypeOptions
-					}
-					onChange={(value) => setAttributes({ postTypes: value || 'post' })}
-					help={__('Post type to search in (theme and active theme CPT).', 'codeweber-gutenberg-blocks')}
+				<PostTypesChecklist
+					value={postTypes}
+					options={postTypesLoading ? [] : postTypeOptions}
+					onChange={(value) => setAttributes({ postTypes: value })}
 				/>
 				<SelectControl
 					label={__('Search content', 'codeweber-gutenberg-blocks')}

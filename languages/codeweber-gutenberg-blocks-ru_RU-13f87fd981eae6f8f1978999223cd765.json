@@ -3761,6 +3761,15 @@
       ],
       "Closed status color": [
         "Цвет статуса «Закрыто»"
+      ],
+      "Mobile menu breakpoint": [
+        "Ширина переключения на мобильное меню"
+      ],
+      "As in theme settings": [
+        "Как в настройках темы"
+      ],
+      "Below this screen width the menu collapses into the hamburger button.": [
+        "Ниже этой ширины экрана меню сворачивается в кнопку-гамбургер."
       ]
     }
   }

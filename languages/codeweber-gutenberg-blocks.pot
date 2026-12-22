@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-02T14:12:15+00:00\n"
+"POT-Creation-Date: 2026-12-22T15:00:51+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: codeweber-gutenberg-blocks\n"
@@ -35,15 +35,15 @@ msgstr ""
 msgid "Codeweber"
 msgstr ""
 
-#: build/blocks/accordion/render.php:160
-#: inc/Plugin.php:1291
+#: build/blocks/accordion/render.php:150
+#: inc/Plugin.php:1300
 #: build/blocks/accordion/index.js:1
 msgid "No content available"
 msgstr ""
 
-#: build/blocks/accordion/render.php:292
+#: build/blocks/accordion/render.php:305
 #: build/blocks/blog-post-widget/render.php:80
-#: build/blocks/post-grid/render.php:1625
+#: build/blocks/post-grid/render.php:1812
 msgid "No posts found."
 msgstr ""
 
@@ -64,7 +64,6 @@ msgstr ""
 #: build/blocks/contacts/index.js:1
 #: build/blocks/header-widgets/index.js:1
 #: build/blocks/navbar/index.js:1
-#: build/blocks/post-grid/index.js:1
 #: build/blocks/yandex-map-v3/index.js:1
 #: build/blocks/yandex-map/index.js:1
 msgid "Address"
@@ -81,7 +80,6 @@ msgstr ""
 #: build/blocks/contacts/index.js:1
 #: build/blocks/form-field/index.js:35
 #: build/blocks/image-simple/index.js:1
-#: build/blocks/post-grid/index.js:1
 #: build/blocks/yandex-map-v3/index.js:1
 #: build/blocks/yandex-map/index.js:1
 msgid "Phone"
@@ -131,22 +129,22 @@ msgstr ""
 msgid "Forms module is not active."
 msgstr ""
 
-#: build/blocks/header-widgets/render.php:38
+#: build/blocks/header-widgets/render.php:42
 #: build/blocks/search/render.php:26
 #: build/blocks/header-widgets/index.js:1
 #: build/blocks/search/index.js:1
 msgid "Type keyword"
 msgstr ""
 
-#: build/blocks/header-widgets/render.php:65
-#: build/blocks/header-widgets/render.php:71
-#: build/blocks/search/render.php:73
+#: build/blocks/header-widgets/render.php:73
+#: build/blocks/header-widgets/render.php:79
+#: build/blocks/search/render.php:77
 #: build/blocks/header-widgets/index.js:1
 #: build/blocks/search/index.js:1
 msgid "Search"
 msgstr ""
 
-#: build/blocks/header-widgets/render.php:77
+#: build/blocks/header-widgets/render.php:85
 msgid "Toggle info"
 msgstr ""
 
@@ -156,10 +154,10 @@ msgid "Edit page texts"
 msgstr ""
 
 #: build/blocks/inline-text-editor/render.php:64
-#: build/blocks/navbar/render.php:297
-#: build/blocks/navbar/templates/extended-center-logo.php:47
-#: build/blocks/navbar/templates/extended.php:60
-#: build/blocks/navbar/templates/fancy-center-logo.php:51
+#: build/blocks/navbar/render.php:314
+#: build/blocks/navbar/templates/extended-center-logo.php:48
+#: build/blocks/navbar/templates/extended.php:61
+#: build/blocks/navbar/templates/fancy-center-logo.php:53
 #: build/blocks/accordion/index.js:1
 #: build/blocks/button/index.js:1
 #: build/blocks/contacts/index.js:1
@@ -173,6 +171,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Close"
 msgstr ""
 
@@ -180,7 +179,7 @@ msgstr ""
 msgid "Save changes"
 msgstr ""
 
-#: build/blocks/lists/render.php:207
+#: build/blocks/lists/render.php:274
 msgid "No items found."
 msgstr ""
 
@@ -198,12 +197,12 @@ msgstr ""
 msgid "No menu items found."
 msgstr ""
 
-#: build/blocks/navbar/templates/center-logo.php:36
-#: build/blocks/navbar/templates/classic.php:89
-#: build/blocks/navbar/templates/extended-center-logo.php:96
-#: build/blocks/navbar/templates/extended.php:48
-#: build/blocks/navbar/templates/fancy-center-logo.php:40
-#: build/blocks/navbar/templates/fancy.php:89
+#: build/blocks/navbar/templates/center-logo.php:38
+#: build/blocks/navbar/templates/classic.php:92
+#: build/blocks/navbar/templates/extended-center-logo.php:99
+#: build/blocks/navbar/templates/extended.php:49
+#: build/blocks/navbar/templates/fancy-center-logo.php:42
+#: build/blocks/navbar/templates/fancy.php:92
 #: build/blocks/header-widgets/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/navbar/index.js:1
@@ -222,7 +221,7 @@ msgstr ""
 msgid "Requisites"
 msgstr ""
 
-#: build/blocks/post-grid/render.php:122
+#: build/blocks/post-grid/render.php:185
 #: build/blocks/card/index.js:1
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
@@ -231,64 +230,64 @@ msgstr ""
 msgid "All"
 msgstr ""
 
-#: build/blocks/post-grid/render.php:200
+#: build/blocks/post-grid/render.php:307
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/post-grid/index.js:1
 msgid "Show More"
 msgstr ""
 
-#: build/blocks/post-grid/render.php:201
+#: build/blocks/post-grid/render.php:308
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/post-grid/index.js:1
 msgid "Load More"
 msgstr ""
 
-#: build/blocks/post-grid/render.php:202
+#: build/blocks/post-grid/render.php:309
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/post-grid/index.js:1
 msgid "Show More Items"
 msgstr ""
 
-#: build/blocks/post-grid/render.php:203
+#: build/blocks/post-grid/render.php:310
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/post-grid/index.js:1
 msgid "More Posts"
 msgstr ""
 
-#: build/blocks/post-grid/render.php:204
+#: build/blocks/post-grid/render.php:311
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/post-grid/index.js:1
 msgid "View All"
 msgstr ""
 
-#: build/blocks/post-grid/render.php:205
+#: build/blocks/post-grid/render.php:312
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/post-grid/index.js:1
 msgid "Show All"
 msgstr ""
 
 #. translators: %d: number of posts in taxonomy term
-#: build/blocks/post-grid/render.php:1134
+#: build/blocks/post-grid/render.php:1304
 #, php-format
 msgid "%d item"
 msgid_plural "%d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: build/blocks/post-grid/render.php:1222
+#: build/blocks/post-grid/render.php:1396
 msgid "No terms selected. Add terms in block settings."
 msgstr ""
 
-#: build/blocks/post-grid/render.php:1282
+#: build/blocks/post-grid/render.php:1456
 msgid "Please select a taxonomy in block settings."
 msgstr ""
 
-#: build/blocks/post-grid/render.php:1301
+#: build/blocks/post-grid/render.php:1483
 msgid "No terms found."
 msgstr ""
 
-#: build/blocks/post-grid/render.php:1584
-#: inc/Plugin.php:801
+#: build/blocks/post-grid/render.php:1771
+#: inc/Plugin.php:820
 #: build/blocks/accordion/index.js:1
 #: build/blocks/avatar/index.js:1
 #: build/blocks/banners/index.js:1
@@ -314,7 +313,7 @@ msgstr ""
 msgid "Enter a shortcode in the block settings."
 msgstr ""
 
-#: build/blocks/tables/render.php:238
+#: build/blocks/tables/render.php:264
 #: build/blocks/tabulator/render.php:85
 msgid "No data"
 msgstr ""
@@ -346,9 +345,7 @@ msgid "Export JSON"
 msgstr ""
 
 #: build/blocks/tabulator/render.php:101
-#: build/blocks/header-widgets/index.js:1
 #: build/blocks/navbar/index.js:1
-#: build/blocks/search/index.js:1
 #: build/blocks/social-icons/index.js:1
 #: build/blocks/tables/index.js:1
 #: build/blocks/tabulator/index.js:1
@@ -367,6 +364,10 @@ msgstr ""
 #: build/blocks/yandex-map-v3/render.php:24
 #: build/blocks/yandex-map/render.php:27
 msgid "Yandex Maps API key is not configured."
+msgstr ""
+
+#: build/blocks/yandex-map-v3/render.php:202
+msgid "floors"
 msgstr ""
 
 #: inc/AltTitleMeta.php:63
@@ -485,7 +486,9 @@ msgstr ""
 #: inc/ImageHotspotCPT.php:359
 #: build/blocks/button/index.js:1
 #: build/blocks/image-simple/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/post-grid/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Button Style"
 msgstr ""
 
@@ -504,6 +507,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/social-wrapper/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Button Size"
 msgstr ""
 
@@ -538,6 +542,8 @@ msgstr ""
 
 #: inc/ImageHotspotCPT.php:462
 #: build/blocks/button/index.js:1
+#: build/blocks/label-plus/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Button Shape"
 msgstr ""
 
@@ -632,6 +638,7 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/image-simple/index.js:1
 #: build/blocks/section/index.js:1
 msgid "Top"
 msgstr ""
@@ -644,7 +651,10 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/cta/index.js:1
 #: build/blocks/divider/index.js:1
+#: build/blocks/image-simple/index.js:1
 #: build/blocks/label-plus/index.js:1
+#: build/blocks/submit-button/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/tabs/index.js:1
 #: build/blocks/text-rotator/index.js:1
 #: build/blocks/yandex-map-v3/index.js:1
@@ -657,6 +667,7 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/image-simple/index.js:1
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/section/index.js:1
 msgid "Bottom"
@@ -671,7 +682,10 @@ msgstr ""
 #: build/blocks/cta/index.js:1
 #: build/blocks/divider/index.js:1
 #: build/blocks/image-simple/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/post-grid/index.js:1
+#: build/blocks/submit-button/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/tabs/index.js:1
 #: build/blocks/text-rotator/index.js:1
 #: build/blocks/yandex-map-v3/index.js:1
@@ -728,6 +742,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Select Icon"
 msgstr ""
 
@@ -745,6 +760,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Search icon..."
 msgstr ""
 
@@ -769,6 +785,7 @@ msgstr ""
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/post-grid/index.js:1
+#: build/blocks/submit-button/index.js:1
 #: build/blocks/yandex-map-v3/index.js:1
 #: build/blocks/yandex-map/index.js:1
 msgid "Cancel"
@@ -850,6 +867,7 @@ msgid "ID"
 msgstr ""
 
 #: inc/ImageHotspotCPT.php:793
+#: build/blocks/form/index.js:1
 #: build/blocks/shortcode-render/index.js:1
 msgid "Shortcode"
 msgstr ""
@@ -893,7 +911,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Subtitle"
 msgstr ""
@@ -905,7 +925,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Paragraph"
 msgstr ""
@@ -920,6 +942,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/image-simple/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/submit-button/index.js:1
 msgid "Button"
@@ -947,6 +970,7 @@ msgstr ""
 #: build/blocks/floating-navigator/index.js:1
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/social-icons/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "Label"
 msgstr ""
 
@@ -965,6 +989,7 @@ msgstr ""
 
 #: inc/InlineTextEditor.php:303
 #: build/blocks/header-widgets/index.js:1
+#: build/blocks/lists/index.js:1
 #: build/blocks/navbar/index.js:1
 #: build/blocks/social-icons/index.js:1
 msgid "Block"
@@ -982,83 +1007,83 @@ msgstr ""
 msgid "Daily from %1$s to %2$s"
 msgstr ""
 
-#: inc/Plugin.php:1509
+#: inc/Plugin.php:1518
 msgid "Drag & drop your files or <span class=\"filepond--label-action\">browse</span>"
 msgstr ""
 
-#: inc/Plugin.php:1510
+#: inc/Plugin.php:1519
 #, php-format
 msgid "Maximum number of files: %s. Please remove excess files."
 msgstr ""
 
-#: inc/Plugin.php:1511
+#: inc/Plugin.php:1520
 #, php-format
 msgid "File is too large. Maximum size: %s"
 msgstr ""
 
-#: inc/Plugin.php:1512
+#: inc/Plugin.php:1521
 #, php-format
 msgid "Total file size is too large. Maximum: %s"
 msgstr ""
 
-#: inc/Plugin.php:1513
+#: inc/Plugin.php:1522
 msgid "Error uploading file"
 msgstr ""
 
-#: inc/Plugin.php:1514
+#: inc/Plugin.php:1523
 msgid "Error adding file"
 msgstr ""
 
-#: inc/Plugin.php:1515
+#: inc/Plugin.php:1524
 #, php-format
 msgid "Maximum number of files: %s. Files removed: %s"
 msgstr ""
 
-#: inc/Plugin.php:1516
+#: inc/Plugin.php:1525
 #, php-format
 msgid "Total file size exceeded. Maximum: %s"
 msgstr ""
 
-#: inc/Plugin.php:1517
+#: inc/Plugin.php:1526
 msgid "Upload complete"
 msgstr ""
 
-#: inc/Plugin.php:1518
+#: inc/Plugin.php:1527
 msgid "Tap to undo"
 msgstr ""
 
-#: inc/Plugin.php:1519
+#: inc/Plugin.php:1528
 msgid "Uploading"
 msgstr ""
 
-#: inc/Plugin.php:1520
+#: inc/Plugin.php:1529
 msgid "tap to cancel"
 msgstr ""
 
-#: inc/Plugin.php:1708
+#: inc/Plugin.php:1717
 #: build/blocks/tables/index.js:1
 msgid "— None —"
 msgstr ""
 
-#: inc/Plugin.php:2452
-#: inc/Plugin.php:2490
+#: inc/Plugin.php:2500
+#: inc/Plugin.php:2538
 msgid "Document not found."
 msgstr ""
 
-#: inc/Plugin.php:2456
-#: inc/Plugin.php:2460
+#: inc/Plugin.php:2504
+#: inc/Plugin.php:2508
 msgid "No file attached to this document."
 msgstr ""
 
-#: inc/Plugin.php:2464
+#: inc/Plugin.php:2512
 msgid "Document file must be CSV, XLS or XLSX."
 msgstr ""
 
-#: inc/Plugin.php:2493
+#: inc/Plugin.php:2541
 msgid "You do not have permission to edit this document."
 msgstr ""
 
-#: inc/Plugin.php:2497
+#: inc/Plugin.php:2545
 msgid "Invalid rows data."
 msgstr ""
 
@@ -1134,6 +1159,7 @@ msgstr ""
 #: build/blocks/accordion/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "Untitled"
 msgstr ""
 
@@ -1312,6 +1338,7 @@ msgstr ""
 #: build/blocks/features/index.js:1
 #: build/blocks/form-field/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/header-widgets/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/lists/index.js:1
@@ -1319,6 +1346,7 @@ msgstr ""
 #: build/blocks/navbar/index.js:1
 #: build/blocks/opening-hours/index.js:1
 #: build/blocks/post-grid/index.js:1
+#: build/blocks/search/index.js:1
 #: build/blocks/section/index.js:1
 #: build/blocks/spacer/index.js:1
 #: build/blocks/swiper/index.js:1
@@ -1326,6 +1354,7 @@ msgstr ""
 #: build/blocks/video/index.js:1
 #: build/blocks/wc-filter-panel/index.js:1
 #: build/blocks/widget/index.js:1
+#: build/blocks/yandex-map-v3/index.js:1
 #: build/blocks/yandex-map/index.js:1
 msgid "Default"
 msgstr ""
@@ -1346,6 +1375,7 @@ msgstr ""
 
 #: build/blocks/accordion/index.js:1
 #: build/blocks/avatar/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
@@ -1355,6 +1385,30 @@ msgstr ""
 
 #: build/blocks/accordion/index.js:1
 msgid "Select the post type to generate accordion items from"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Item text"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Full content"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Excerpt"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Trimmed to length"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Full content keeps formatting and runs shortcodes."
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Length (characters)"
 msgstr ""
 
 #: build/blocks/accordion/index.js:1
@@ -1386,6 +1440,7 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/label-plus/index.js:1
 msgid "Card"
 msgstr ""
 
@@ -1399,12 +1454,15 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/social-icons/index.js:1
 msgid "Icon"
 msgstr ""
 
 #: build/blocks/accordion/index.js:1
 #: build/blocks/button/index.js:1
+#: build/blocks/label-plus/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Icon Position"
 msgstr ""
 
@@ -1471,6 +1529,23 @@ msgid "When enabled, the first item is forced open (others closed)."
 msgstr ""
 
 #: build/blocks/accordion/index.js:1
+msgid "Item spacing"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Default (theme)"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+msgid "Card class"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
+#: build/blocks/form-field/index.js:35
+msgid "Button class"
+msgstr ""
+
+#: build/blocks/accordion/index.js:1
 msgid "Card Background"
 msgstr ""
 
@@ -1479,6 +1554,7 @@ msgstr ""
 #: build/blocks/columns/index.js:1
 #: build/blocks/contacts/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/header-widgets/index.js:1
 #: build/blocks/image-simple/index.js:1
@@ -1502,6 +1578,7 @@ msgstr ""
 #: build/blocks/cta/index.js:1
 #: build/blocks/dropcap/index.js:1
 #: build/blocks/floating-navigator/index.js:1
+#: build/blocks/form/index.js:1
 #: build/blocks/header-widgets/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
 #: build/blocks/image-simple/index.js:1
@@ -1511,6 +1588,7 @@ msgstr ""
 #: build/blocks/navbar/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/swiper/index.js:1
+#: build/blocks/tables/index.js:1
 #: build/blocks/yandex-map-v3/index.js:1
 msgid "Light"
 msgstr ""
@@ -1526,6 +1604,7 @@ msgstr ""
 #: build/blocks/cta/index.js:1
 #: build/blocks/dropcap/index.js:1
 #: build/blocks/floating-navigator/index.js:1
+#: build/blocks/form/index.js:1
 #: build/blocks/header-widgets/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/logo/index.js:1
@@ -1534,6 +1613,7 @@ msgstr ""
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/section/index.js:1
 #: build/blocks/swiper/index.js:1
+#: build/blocks/tables/index.js:1
 #: build/blocks/yandex-map-v3/index.js:1
 #: build/blocks/yandex-map/index.js:1
 msgid "Dark"
@@ -1552,6 +1632,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Font Icons"
 msgstr ""
 
@@ -1568,6 +1649,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "SVG Lineal"
 msgstr ""
 
@@ -1584,6 +1666,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "SVG Solid"
 msgstr ""
 
@@ -1600,6 +1683,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "No icon tabs available"
 msgstr ""
 
@@ -1616,6 +1700,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "No icons found"
 msgstr ""
 
@@ -1632,6 +1717,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Enter search query to display all icons"
 msgstr ""
 
@@ -1648,6 +1734,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Remove Icon"
 msgstr ""
 
@@ -1655,12 +1742,10 @@ msgstr ""
 #: build/blocks/button/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/lists/index.js:1
-#: build/blocks/post-grid/index.js:1
 msgid "Loading posts..."
 msgstr ""
 
 #: build/blocks/accordion/index.js:1
-#: build/blocks/lists/index.js:1
 msgid "No posts found. Please select a post type and check your filters."
 msgstr ""
 
@@ -1721,6 +1806,7 @@ msgstr ""
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/social-icons/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/yandex-map-v3/index.js:1
 msgid "Remove"
 msgstr ""
@@ -1779,6 +1865,7 @@ msgstr ""
 #: build/blocks/form-field/index.js:1
 #: build/blocks/form-field/index.js:35
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -1787,7 +1874,6 @@ msgstr ""
 #: build/blocks/icon/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/label-plus/index.js:1
-#: build/blocks/lists/index.js:1
 #: build/blocks/logo/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/navbar/index.js:1
@@ -1799,6 +1885,7 @@ msgstr ""
 #: build/blocks/social-wrapper/index.js:1
 #: build/blocks/submit-button/index.js:1
 #: build/blocks/swiper/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/tabs/index.js:1
 #: build/blocks/text-rotator/index.js:1
 #: build/blocks/top-header/index.js:1
@@ -1822,6 +1909,7 @@ msgstr ""
 #: build/blocks/form-field/index.js:1
 #: build/blocks/form-field/index.js:35
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -1840,6 +1928,7 @@ msgstr ""
 #: build/blocks/social-wrapper/index.js:1
 #: build/blocks/submit-button/index.js:1
 #: build/blocks/swiper/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/tabs/index.js:1
 #: build/blocks/top-header/index.js:1
 #: build/blocks/video/index.js:1
@@ -1863,6 +1952,7 @@ msgstr ""
 #: build/blocks/form-field/index.js:1
 #: build/blocks/form-field/index.js:35
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -1884,6 +1974,7 @@ msgstr ""
 #: build/blocks/spacer/index.js:1
 #: build/blocks/submit-button/index.js:1
 #: build/blocks/swiper/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/tabs/index.js:1
 #: build/blocks/text-rotator/index.js:1
 #: build/blocks/top-header/index.js:1
@@ -1905,6 +1996,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/form-field/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -1913,7 +2005,6 @@ msgstr ""
 #: build/blocks/icon/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/label-plus/index.js:1
-#: build/blocks/lists/index.js:1
 #: build/blocks/logo/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/navbar/index.js:1
@@ -1923,6 +2014,7 @@ msgstr ""
 #: build/blocks/social-icons/index.js:1
 #: build/blocks/social-wrapper/index.js:1
 #: build/blocks/swiper/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/tabs/index.js:1
 #: build/blocks/top-header/index.js:1
 #: build/blocks/video/index.js:1
@@ -1943,6 +2035,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/form-field/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -1951,7 +2044,6 @@ msgstr ""
 #: build/blocks/icon/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/label-plus/index.js:1
-#: build/blocks/lists/index.js:1
 #: build/blocks/logo/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/paragraph/index.js:1
@@ -1960,6 +2052,7 @@ msgstr ""
 #: build/blocks/social-icons/index.js:1
 #: build/blocks/social-wrapper/index.js:1
 #: build/blocks/swiper/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/tabs/index.js:1
 #: build/blocks/top-header/index.js:1
 #: build/blocks/video/index.js:1
@@ -1980,6 +2073,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/form-field/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -1988,7 +2082,6 @@ msgstr ""
 #: build/blocks/icon/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/label-plus/index.js:1
-#: build/blocks/lists/index.js:1
 #: build/blocks/logo/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/navbar/index.js:1
@@ -1998,6 +2091,7 @@ msgstr ""
 #: build/blocks/social-icons/index.js:1
 #: build/blocks/social-wrapper/index.js:1
 #: build/blocks/swiper/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/tabs/index.js:1
 #: build/blocks/top-header/index.js:1
 #: build/blocks/video/index.js:1
@@ -2018,6 +2112,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/form-field/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2035,6 +2130,7 @@ msgstr ""
 #: build/blocks/social-icons/index.js:1
 #: build/blocks/social-wrapper/index.js:1
 #: build/blocks/swiper/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/tabs/index.js:1
 #: build/blocks/top-header/index.js:1
 #: build/blocks/video/index.js:1
@@ -2053,6 +2149,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2073,6 +2170,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2096,6 +2194,7 @@ msgstr ""
 #: build/blocks/form-field/index.js:1
 #: build/blocks/form-field/index.js:35
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2121,6 +2220,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2138,6 +2238,7 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2152,6 +2253,7 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2166,6 +2268,7 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2180,6 +2283,7 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2194,6 +2298,7 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2208,6 +2313,7 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2222,6 +2328,7 @@ msgstr ""
 #: build/blocks/counter/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -2373,6 +2480,7 @@ msgstr ""
 #: build/blocks/form/index.js:1
 #: build/blocks/group-button/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/image-simple/index.js:1
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/section/index.js:1
 #: build/blocks/submit-button/index.js:1
@@ -2401,6 +2509,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/paragraph/index.js:1
 #: build/blocks/social-icons/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "Size"
 msgstr ""
 
@@ -2422,6 +2531,7 @@ msgstr ""
 #: build/blocks/blog-tag-widget/index.js:1
 #: build/blocks/form-field/index.js:3
 #: build/blocks/form/index.js:1
+#: build/blocks/lists/index.js:1
 #: build/blocks/post-grid/index.js:1
 msgid "Name"
 msgstr ""
@@ -2477,9 +2587,11 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/floating-navigator/index.js:1
+#: build/blocks/form/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
 #: build/blocks/image-simple/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/navbar/index.js:1
@@ -2503,8 +2615,10 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/floating-navigator/index.js:1
+#: build/blocks/form/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/navbar/index.js:1
@@ -2527,8 +2641,11 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/floating-navigator/index.js:1
+#: build/blocks/form/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
+#: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/paragraph/index.js:1
 #: build/blocks/post-grid/index.js:1
@@ -2549,8 +2666,11 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/floating-navigator/index.js:1
+#: build/blocks/form/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
+#: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/paragraph/index.js:1
 #: build/blocks/post-grid/index.js:1
@@ -2569,8 +2689,11 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/floating-navigator/index.js:1
+#: build/blocks/form/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
+#: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/paragraph/index.js:1
 #: build/blocks/post-grid/index.js:1
@@ -2609,6 +2732,7 @@ msgstr ""
 #: build/blocks/label-plus/index.js:1
 #: build/blocks/paragraph/index.js:1
 #: build/blocks/section/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "Color"
 msgstr ""
 
@@ -2743,6 +2867,18 @@ msgstr ""
 #: build/blocks/features/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/section/index.js:1
+msgid "Dark 90%"
+msgstr ""
+
+#: build/blocks/banners/index.js:1
+#: build/blocks/card/index.js:1
+#: build/blocks/column/index.js:1
+#: build/blocks/counter/index.js:1
+#: build/blocks/divider/index.js:1
+#: build/blocks/feature/index.js:1
+#: build/blocks/features/index.js:1
+#: build/blocks/grid-item/index.js:1
+#: build/blocks/section/index.js:1
 msgid "Light 30%"
 msgstr ""
 
@@ -2804,6 +2940,18 @@ msgstr ""
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/section/index.js:1
 msgid "Light 80%"
+msgstr ""
+
+#: build/blocks/banners/index.js:1
+#: build/blocks/card/index.js:1
+#: build/blocks/column/index.js:1
+#: build/blocks/counter/index.js:1
+#: build/blocks/divider/index.js:1
+#: build/blocks/feature/index.js:1
+#: build/blocks/features/index.js:1
+#: build/blocks/grid-item/index.js:1
+#: build/blocks/section/index.js:1
+msgid "Light 90%"
 msgstr ""
 
 #: build/blocks/banners/index.js:1
@@ -3652,6 +3800,7 @@ msgstr ""
 #: build/blocks/counters/index.js:1
 #: build/blocks/form-field/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/lists/index.js:1
@@ -3796,6 +3945,7 @@ msgstr ""
 #: build/blocks/banners/index.js:1
 #: build/blocks/columns/index.js:1
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/post-grid/index.js:1
@@ -3962,6 +4112,7 @@ msgid "Single"
 msgstr ""
 
 #: build/blocks/banners/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/post-grid/index.js:1
@@ -4243,6 +4394,7 @@ msgstr ""
 #: build/blocks/divider/index.js:1
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/post-grid/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/tabs/index.js:1
 #: build/blocks/text-rotator/index.js:1
 msgid "Center"
@@ -4389,14 +4541,17 @@ msgid "Mouse"
 msgstr ""
 
 #: build/blocks/banners/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "S"
 msgstr ""
 
 #: build/blocks/banners/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "M"
 msgstr ""
 
 #: build/blocks/banners/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "L"
 msgstr ""
 
@@ -4541,6 +4696,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Additional CSS classes"
@@ -4600,12 +4756,14 @@ msgstr ""
 
 #: build/blocks/blog-category-widget/index.js:1
 #: build/blocks/blog-tag-widget/index.js:1
+#: build/blocks/lists/index.js:1
 #: build/blocks/post-grid/index.js:1
 msgid "Count"
 msgstr ""
 
 #: build/blocks/blog-category-widget/index.js:1
 #: build/blocks/blog-tag-widget/index.js:1
+#: build/blocks/lists/index.js:1
 #: build/blocks/post-grid/index.js:1
 msgid "Slug"
 msgstr ""
@@ -4635,6 +4793,7 @@ msgstr ""
 #: build/blocks/blog-category-widget/index.js:1
 #: build/blocks/blog-post-widget/index.js:1
 #: build/blocks/blog-tag-widget/index.js:1
+#: build/blocks/lists/index.js:1
 msgid "Order by"
 msgstr ""
 
@@ -4735,12 +4894,12 @@ msgid "Number of posts"
 msgstr ""
 
 #: build/blocks/blog-post-widget/index.js:1
+#: build/blocks/lists/index.js:1
 #: build/blocks/post-grid/index.js:1
 msgid "Source"
 msgstr ""
 
 #: build/blocks/blog-post-widget/index.js:1
-#: build/blocks/post-grid/index.js:1
 #: build/blocks/yandex-map-v3/index.js:1
 #: build/blocks/yandex-map/index.js:1
 msgid "Category"
@@ -4753,6 +4912,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/paragraph/index.js:1
 #: build/blocks/post-grid/index.js:1
@@ -4803,8 +4963,10 @@ msgstr ""
 
 #: build/blocks/blog-tag-widget/index.js:1
 #: build/blocks/dropcap/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/navbar/index.js:1
 #: build/blocks/social-icons/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "Style"
 msgstr ""
 
@@ -4969,6 +5131,7 @@ msgstr ""
 #: build/blocks/image-simple/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/social-icons/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "URL"
 msgstr ""
 
@@ -5114,13 +5277,11 @@ msgstr ""
 
 #: build/blocks/button/index.js:1
 #: build/blocks/image-simple/index.js:1
-#: build/blocks/post-grid/index.js:1
 msgid "Download"
 msgstr ""
 
 #: build/blocks/button/index.js:1
 #: build/blocks/image-simple/index.js:1
-#: build/blocks/post-grid/index.js:1
 msgid "Send to Email"
 msgstr ""
 
@@ -5136,21 +5297,16 @@ msgid "No documents found"
 msgstr ""
 
 #: build/blocks/button/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/submit-button/index.js:1
-msgid "Button Settings"
-msgstr ""
-
-#: build/blocks/button/index.js:1
 msgid "Button Type"
-msgstr ""
-
-#: build/blocks/button/index.js:1
-msgid "Type: Social (set by Social Wrapper)"
 msgstr ""
 
 #: build/blocks/button/index.js:1
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
+#: build/blocks/label-plus/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Button Color"
 msgstr ""
 
@@ -5161,7 +5317,33 @@ msgstr ""
 #: build/blocks/features/index.js:1
 #: build/blocks/icon/index.js:1
 #: build/blocks/label-plus/index.js:1
+#: build/blocks/submit-button/index.js:1
 msgid "Gradient Color"
+msgstr ""
+
+#: build/blocks/button/index.js:1
+#: build/blocks/label-plus/index.js:1
+#: build/blocks/post-grid/index.js:1
+#: build/blocks/submit-button/index.js:1
+msgid "Icon Class"
+msgstr ""
+
+#: build/blocks/button/index.js:1
+#: build/blocks/divider/index.js:1
+#: build/blocks/label-plus/index.js:1
+#: build/blocks/lists/index.js:1
+#: build/blocks/menu/index.js:1
+#: build/blocks/submit-button/index.js:1
+msgid "Current icon:"
+msgstr ""
+
+#: build/blocks/button/index.js:1
+#: build/blocks/submit-button/index.js:1
+msgid "Button Settings"
+msgstr ""
+
+#: build/blocks/button/index.js:1
+msgid "Type: Social (set by Social Wrapper)"
 msgstr ""
 
 #: build/blocks/button/index.js:1
@@ -5174,17 +5356,6 @@ msgstr ""
 
 #: build/blocks/button/index.js:1
 msgid "Link Text Color"
-msgstr ""
-
-#: build/blocks/button/index.js:1
-msgid "Icon Class"
-msgstr ""
-
-#: build/blocks/button/index.js:1
-#: build/blocks/divider/index.js:1
-#: build/blocks/lists/index.js:1
-#: build/blocks/menu/index.js:1
-msgid "Current icon:"
 msgstr ""
 
 #: build/blocks/button/index.js:1
@@ -5674,6 +5845,7 @@ msgstr ""
 #: build/blocks/card/index.js:1
 #: build/blocks/column/index.js:1
 #: build/blocks/columns/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/group-button/index.js:1
@@ -5892,6 +6064,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/text-rotator/index.js:1
@@ -5904,6 +6077,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/text-rotator/index.js:1
@@ -5916,6 +6090,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/text-rotator/index.js:1
@@ -5928,6 +6103,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/text-rotator/index.js:1
@@ -5940,6 +6116,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/text-rotator/index.js:1
@@ -5952,6 +6129,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/text-rotator/index.js:1
@@ -5964,6 +6142,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/text-rotator/index.js:1
@@ -5976,6 +6155,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Subtitle Tag"
@@ -5986,7 +6166,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Subtitle Color Type"
 msgstr ""
@@ -5996,7 +6178,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Subtitle Color"
 msgstr ""
@@ -6006,7 +6190,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Subtitle Size"
 msgstr ""
@@ -6016,7 +6202,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Subtitle Weight"
 msgstr ""
@@ -6026,7 +6214,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Subtitle Transform"
 msgstr ""
@@ -6036,6 +6226,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Lead Style"
@@ -6046,7 +6237,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Subtitle Class"
 msgstr ""
@@ -6056,6 +6249,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/paragraph/index.js:1
 #: build/blocks/widget/index.js:1
@@ -6067,7 +6261,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Paragraph Color Type"
 msgstr ""
@@ -6077,7 +6273,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Paragraph Color"
 msgstr ""
@@ -6087,7 +6285,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Paragraph Size"
 msgstr ""
@@ -6097,7 +6297,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Paragraph Weight"
 msgstr ""
@@ -6107,7 +6309,9 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Paragraph Transform"
 msgstr ""
@@ -6117,10 +6321,21 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/paragraph/index.js:1
+#: build/blocks/post-grid/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Paragraph Class"
+msgstr ""
+
+#: build/blocks/contacts/index.js:1
+#: build/blocks/counter/index.js:1
+#: build/blocks/feature/index.js:1
+#: build/blocks/features/index.js:1
+#: build/blocks/icon/index.js:1
+#: build/blocks/label-plus/index.js:1
+msgid "Text / Number"
 msgstr ""
 
 #: build/blocks/contacts/index.js:1
@@ -6485,14 +6700,13 @@ msgstr ""
 #: build/blocks/form/index.js:1
 #: build/blocks/header-widgets/index.js:1
 #: build/blocks/navbar/index.js:1
-#: build/blocks/post-grid/index.js:1
 msgid "Email"
 msgstr ""
 
 #: build/blocks/contacts/index.js:1
-#: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/search/index.js:1
+#: build/blocks/switcher/index.js:1
 #: build/blocks/top-header/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Block Settings"
@@ -6500,7 +6714,6 @@ msgstr ""
 
 #: build/blocks/contacts/index.js:1
 #: build/blocks/grid-item/index.js:1
-#: build/blocks/lists/index.js:1
 msgid "Item Class"
 msgstr ""
 
@@ -6650,7 +6863,9 @@ msgid "Text color"
 msgstr ""
 
 #: build/blocks/copyright/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-layout/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "Alignment"
 msgstr ""
 
@@ -6840,6 +7055,7 @@ msgstr ""
 
 #: build/blocks/counters/index.js:1
 #: build/blocks/menu/index.js:1
+#: build/blocks/switcher/index.js:1
 msgid "Items"
 msgstr ""
 
@@ -6879,6 +7095,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Enable Title"
@@ -6897,6 +7114,7 @@ msgstr ""
 #: build/blocks/feature/index.js:1
 #: build/blocks/features/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/widget/index.js:1
 msgid "Enable Paragraph"
@@ -6995,6 +7213,7 @@ msgstr ""
 #: build/blocks/divider/index.js:1
 #: build/blocks/form-field/index.js:35
 #: build/blocks/form/index.js:1
+#: build/blocks/grid-designer/index.js:1
 #: build/blocks/grid-item/index.js:1
 #: build/blocks/grid-layout/index.js:1
 #: build/blocks/submit-button/index.js:1
@@ -7306,6 +7525,7 @@ msgstr ""
 #: build/blocks/floating-navigator/index.js:1
 #: build/blocks/heading-subtitle/index.js:1
 #: build/blocks/label-plus/index.js:1
+#: build/blocks/lists/index.js:1
 #: build/blocks/opening-hours/index.js:1
 #: build/blocks/text-rotator/index.js:1
 msgid "Content"
@@ -7590,6 +7810,7 @@ msgid "You can use placeholders: {document_url}, {document_title}, {document_tit
 msgstr ""
 
 #: build/blocks/form-field/index.js:35
+#: build/blocks/lists/index.js:1
 msgid "— Select —"
 msgstr ""
 
@@ -7738,10 +7959,6 @@ msgstr ""
 
 #: build/blocks/form-field/index.js:35
 msgid "Render options as Bootstrap toggle buttons instead of checkboxes/radios."
-msgstr ""
-
-#: build/blocks/form-field/index.js:35
-msgid "Button class"
 msgstr ""
 
 #: build/blocks/form-field/index.js:35
@@ -8111,6 +8328,42 @@ msgid "Form ID is assigned automatically from the CPT Form ID and cannot be chan
 msgstr ""
 
 #: build/blocks/form/index.js:1
+msgid "Sidebar Step Navigation"
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Show step list in a left sidebar instead of the progress bar. Only applies to multi-page forms (2+ Form Page blocks)."
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Sidebar Placement"
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Inline (next to the form)"
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Shortcode (place manually)"
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Copy this shortcode into any other block on the page to place the step list there."
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Sidebar Theme"
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Accent Color Type"
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Accent Color"
+msgstr ""
+
+#: build/blocks/form/index.js:1
 msgid "Email Settings"
 msgstr ""
 
@@ -8178,6 +8431,157 @@ msgstr ""
 msgid "Form Align"
 msgstr ""
 
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Magazine"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Bento 1"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Bento 2"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Bento 3"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Bento 4"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Bento 5"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+#: build/blocks/post-grid/index.js:1
+#: build/blocks/swiper/index.js:1
+msgid "Row"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+#: build/blocks/post-grid/index.js:1
+#: build/blocks/swiper/index.js:1
+msgid "Column"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Dense"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Row Dense"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Column Dense"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+msgid "Design positions"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+msgid "Design Grid"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+msgid "Stop designing"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+msgid "Drag across empty space on the canvas to draw a new item; drag inside an existing one to reposition it. Remove one with × next to its number. (Same toggle is also in the block toolbar.)"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Presets"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Rows"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+#: build/blocks/tables/index.js:1
+msgid "+ Add Row"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "e.g. 20px or 1rem 2rem"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Mobile columns (< 768px)"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Tablet columns (768px–991px)"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "align-items"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "justify-items"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "align-content"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "justify-content"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "grid-auto-flow"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "min-height"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Grid Class"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Grid Data"
+msgstr ""
+
+#: build/blocks/grid-designer/index.js:1
+#: build/blocks/grid-layout/index.js:1
+msgid "Grid ID"
+msgstr ""
+
 #: build/blocks/grid-item/index.js:1
 msgid "Grid Position"
 msgstr ""
@@ -8218,115 +8622,6 @@ msgstr ""
 msgid "Item ID"
 msgstr ""
 
-#: build/blocks/grid-layout/index.js:1
-msgid "Magazine"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Bento 1"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Bento 2"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Bento 3"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Bento 4"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Bento 5"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-#: build/blocks/post-grid/index.js:1
-#: build/blocks/swiper/index.js:1
-msgid "Row"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-#: build/blocks/post-grid/index.js:1
-#: build/blocks/swiper/index.js:1
-msgid "Column"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Dense"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Row Dense"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Column Dense"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Presets"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Rows"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-#: build/blocks/tables/index.js:1
-msgid "+ Add Row"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "e.g. 20px or 1rem 2rem"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Mobile columns (< 768px)"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Tablet columns (768px–991px)"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "align-items"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "justify-items"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "align-content"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "justify-content"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "grid-auto-flow"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "min-height"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Grid Class"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Grid Data"
-msgstr ""
-
-#: build/blocks/grid-layout/index.js:1
-msgid "Grid ID"
-msgstr ""
-
 #: build/blocks/group-button/index.js:1
 msgid "Group align"
 msgstr ""
@@ -8341,6 +8636,32 @@ msgstr ""
 
 #: build/blocks/group-button/index.js:1
 msgid "Group ID"
+msgstr ""
+
+#: build/blocks/header-widgets/index.js:1
+#: build/blocks/lists/index.js:1
+#: build/blocks/search/index.js:1
+msgid "Icon color"
+msgstr ""
+
+#: build/blocks/header-widgets/index.js:1
+#: build/blocks/search/index.js:1
+msgid "Post types"
+msgstr ""
+
+#: build/blocks/header-widgets/index.js:1
+#: build/blocks/search/index.js:1
+msgid "Post types to search in. At least one is required."
+msgstr ""
+
+#: build/blocks/header-widgets/index.js:1
+#: build/blocks/search/index.js:1
+msgid "Taxonomies to search"
+msgstr ""
+
+#: build/blocks/header-widgets/index.js:1
+#: build/blocks/search/index.js:1
+msgid "Term names are searched in these taxonomies. At least one is required."
 msgstr ""
 
 #: build/blocks/header-widgets/index.js:1
@@ -8438,11 +8759,6 @@ msgstr ""
 
 #: build/blocks/header-widgets/index.js:1
 #: build/blocks/search/index.js:1
-msgid "Post types"
-msgstr ""
-
-#: build/blocks/header-widgets/index.js:1
-#: build/blocks/search/index.js:1
 msgid "Search content"
 msgstr ""
 
@@ -8457,6 +8773,7 @@ msgid "Show excerpt"
 msgstr ""
 
 #: build/blocks/header-widgets/index.js:1
+#: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 #: build/blocks/post-grid/index.js:1
 #: build/blocks/search/index.js:1
@@ -8471,6 +8788,11 @@ msgstr ""
 #: build/blocks/header-widgets/index.js:1
 #: build/blocks/search/index.js:1
 msgid "Include taxonomies"
+msgstr ""
+
+#: build/blocks/header-widgets/index.js:1
+#: build/blocks/search/index.js:1
+msgid "Show post type in taxonomy headings"
 msgstr ""
 
 #: build/blocks/header-widgets/index.js:1
@@ -8620,6 +8942,7 @@ msgid "Enter paragraph…"
 msgstr ""
 
 #: build/blocks/heading-subtitle/index.js:1
+#: build/blocks/label-plus/index.js:1
 #: build/blocks/paragraph/index.js:1
 #: build/blocks/text-rotator/index.js:1
 msgid "Typography"
@@ -8812,6 +9135,184 @@ msgid "Outline"
 msgstr ""
 
 #: build/blocks/image-simple/index.js:1
+msgid "Base — all screens"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Extra large (≥1200px)"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Extra extra large (≥1400px)"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Wide (≥1921px)"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Center (default)"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Top left"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Top center"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Top right"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Center left"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Center right"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Bottom left"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Bottom center"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Bottom right"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Enable positioning"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Take the block out of the flow and place it manually."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Unavailable with parallax: rellax rewrites the inline transform on every scroll."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "The parent element must be position-relative, otherwise offsets are measured from the nearest positioned ancestor."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Z-index"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Stacking order. Leave empty to inherit from the theme."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Parallax (rellax)"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Moves the block on scroll, like the decorative shapes in the theme demos."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Parallax speed"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Negative moves against the scroll, positive with it. Effect is off in the editor."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Breakpoint"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "empty fields inherit the smaller breakpoint"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Position type"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Inherit from smaller breakpoint"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "position-absolute (default)"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Left/Right and Top/Bottom are controlled by Center horizontally/vertically below."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Left/Right are controlled by Center horizontally below."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Top/Bottom are controlled by Center vertically below."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Scale, %"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Clear this breakpoint"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Transform origin"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Center horizontally (X: −50%)"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Sets left: 50% automatically and takes over Left/Right — clears any values set there."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Center vertically (Y: −50%)"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Sets top: 50% automatically and takes over Top/Bottom — clears any values set there."
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Visibility"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Show from"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Always visible"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+#: build/blocks/post-grid/index.js:1
+#: build/blocks/tabulator/index.js:1
+msgid "Display"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Hide from"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
+msgid "Never hidden"
+msgstr ""
+
+#: build/blocks/image-simple/index.js:1
 msgid "Effects"
 msgstr ""
 
@@ -8845,7 +9346,32 @@ msgid "No output for visitors. On the frontend, logged-in editors see a button t
 msgstr ""
 
 #: build/blocks/label-plus/index.js:1
+msgid "Display Type"
+msgstr ""
+
+#: build/blocks/label-plus/index.js:1
+#: build/blocks/post-grid/index.js:1
+msgid "Badge"
+msgstr ""
+
+#: build/blocks/label-plus/index.js:1
+msgid "Absolute Position"
+msgstr ""
+
+#: build/blocks/label-plus/index.js:1
+msgid "Off — the card sits in the normal flow instead of floating over the parent."
+msgstr ""
+
+#: build/blocks/label-plus/index.js:1
+msgid "Enable Icon"
+msgstr ""
+
+#: build/blocks/label-plus/index.js:1
 msgid "Add \"counter\" class"
+msgstr ""
+
+#: build/blocks/label-plus/index.js:1
+msgid "Badge Color"
 msgstr ""
 
 #: build/blocks/label-plus/index.js:1
@@ -8865,7 +9391,60 @@ msgid "Happy Clients"
 msgstr ""
 
 #: build/blocks/lists/index.js:1
-msgid "Lists Settings"
+msgid "Up"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+#: build/blocks/section/index.js:1
+msgid "Down"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "Add post"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+#: build/blocks/post-grid/index.js:1
+msgid "Add"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "Nothing picked yet — the list stays empty."
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "Add term"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+#: build/blocks/post-grid/index.js:1
+msgid "Posts"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "Pick posts manually"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "Choose and order individual posts instead of querying them."
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+#: build/blocks/post-grid/index.js:1
+msgid "— Select taxonomy —"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "Pick terms manually"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "Choose and order individual terms instead of querying them."
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+#: build/blocks/menu/index.js:1
+msgid "Hide empty terms"
 msgstr ""
 
 #: build/blocks/lists/index.js:1
@@ -8878,10 +9457,6 @@ msgstr ""
 
 #: build/blocks/lists/index.js:1
 msgid "3 col"
-msgstr ""
-
-#: build/blocks/lists/index.js:1
-msgid "Select the post type to generate list items from"
 msgstr ""
 
 #: build/blocks/lists/index.js:1
@@ -8927,14 +9502,6 @@ msgid "Plain"
 msgstr ""
 
 #: build/blocks/lists/index.js:1
-msgid "CSS class applied to each <li> element"
-msgstr ""
-
-#: build/blocks/lists/index.js:1
-msgid "Icon color"
-msgstr ""
-
-#: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 msgid "Bullet Background"
 msgstr ""
@@ -8942,6 +9509,26 @@ msgstr ""
 #: build/blocks/lists/index.js:1
 #: build/blocks/menu/index.js:1
 msgid "Enable background color for bullet icons"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "UL Class"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "CSS classes added to the <ul> / <ol> element"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "LI Class"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "CSS classes added to every <li> element"
+msgstr ""
+
+#: build/blocks/lists/index.js:1
+msgid "Nothing to show. Check the data source, the picked entries and the filters."
 msgstr ""
 
 #: build/blocks/lists/index.js:1
@@ -9101,10 +9688,6 @@ msgstr ""
 
 #: build/blocks/menu/index.js:1
 msgid "Build menu from taxonomy terms (e.g. Categories)"
-msgstr ""
-
-#: build/blocks/menu/index.js:1
-msgid "Hide empty terms"
 msgstr ""
 
 #: build/blocks/menu/index.js:1
@@ -9311,30 +9894,6 @@ msgid "Navbar 8 - Extended Center Logo"
 msgstr ""
 
 #: build/blocks/navbar/index.js:1
-msgid "Theme default (header_1)"
-msgstr ""
-
-#: build/blocks/navbar/index.js:1
-msgid "Header Menu 1"
-msgstr ""
-
-#: build/blocks/navbar/index.js:1
-msgid "Header Menu"
-msgstr ""
-
-#: build/blocks/navbar/index.js:1
-msgid "Offcanvas Menu"
-msgstr ""
-
-#: build/blocks/navbar/index.js:1
-msgid "Footer Menu"
-msgstr ""
-
-#: build/blocks/navbar/index.js:1
-msgid "Theme default (header)"
-msgstr ""
-
-#: build/blocks/navbar/index.js:1
 msgid "Both"
 msgstr ""
 
@@ -9381,6 +9940,22 @@ msgstr ""
 #: build/blocks/navbar/index.js:1
 #: build/blocks/social-icons/index.js:1
 msgid "Outline primary"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "not assigned"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "— Select menu —"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "Theme location"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "Specific menu"
 msgstr ""
 
 #: build/blocks/navbar/index.js:1
@@ -9444,11 +10019,35 @@ msgid "Custom URL for logo/home link"
 msgstr ""
 
 #: build/blocks/navbar/index.js:1
+msgid "Menu Source (Primary)"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "Pick a theme location, or a menu directly — useful for menus assigned to no location"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "Menu (Primary)"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
 msgid "Menu Location (Primary)"
 msgstr ""
 
 #: build/blocks/navbar/index.js:1
-msgid "Theme location for main menu"
+msgid "Theme default (header_1)"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "Menu Source (Right)"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "For center-logo templates: second menu on the right"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "Menu (Right)"
 msgstr ""
 
 #: build/blocks/navbar/index.js:1
@@ -9456,7 +10055,7 @@ msgid "Menu Location (Right)"
 msgstr ""
 
 #: build/blocks/navbar/index.js:1
-msgid "For center-logo templates: second menu on the right"
+msgid "Theme default (header)"
 msgstr ""
 
 #: build/blocks/navbar/index.js:1
@@ -9465,6 +10064,30 @@ msgstr ""
 
 #: build/blocks/navbar/index.js:1
 msgid "Submenu depth: 1 = top only, 4 = 4 levels"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "Mobile menu breakpoint"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "As in theme settings"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "992px (lg)"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "1200px (xl)"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "1400px (xxl)"
+msgstr ""
+
+#: build/blocks/navbar/index.js:1
+msgid "Below this screen width the menu collapses into the hamburger button."
 msgstr ""
 
 #: build/blocks/navbar/index.js:1
@@ -9689,10 +10312,6 @@ msgid "— Select type —"
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
-msgid "Add"
-msgstr ""
-
-#: build/blocks/post-grid/index.js:1
 msgid "HTML Block"
 msgstr ""
 
@@ -9725,10 +10344,6 @@ msgid "Pick the first image from the project gallery that has the selected Image
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
-msgid "— Select taxonomy —"
-msgstr ""
-
-#: build/blocks/post-grid/index.js:1
 msgid "— Select term —"
 msgstr ""
 
@@ -9756,10 +10371,6 @@ msgstr ""
 
 #: build/blocks/post-grid/index.js:1
 msgid "0 = top-level terms only (for hierarchical taxonomies)."
-msgstr ""
-
-#: build/blocks/post-grid/index.js:1
-msgid "Posts"
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
@@ -9873,6 +10484,31 @@ msgid "Use the HTML-capable \"Alternative Title\" meta field instead of the post
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
+msgid "Styles the category/taxonomy text shown on the card. Only applied by templates that support it (currently: Post default/card, Modules)."
+msgstr ""
+
+#: build/blocks/post-grid/index.js:1
+msgid "Additional CSS classes (appended to computed classes). Only applied by templates that support it (currently: Post default/card, Modules)."
+msgstr ""
+
+#: build/blocks/post-grid/index.js:1
+msgid "Icon Color"
+msgstr ""
+
+#: build/blocks/post-grid/index.js:1
+msgid "Leave empty to use each item’s own color."
+msgstr ""
+
+#: build/blocks/post-grid/index.js:1
+msgid "Icon Size"
+msgstr ""
+
+#: build/blocks/post-grid/index.js:1
+msgid "Additional CSS classes (appended to computed classes). Only applied by templates that support it (currently: Modules)."
+msgstr ""
+
+#: build/blocks/post-grid/index.js:1
+#: build/blocks/yandex-map-v3/index.js:1
 msgid "Show Title"
 msgstr ""
 
@@ -10044,6 +10680,10 @@ msgid "Visitors will see buttons for each term of this taxonomy."
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
+msgid "Show only terms that have posts within the block selection; hide the whole bar when none remain."
+msgstr ""
+
+#: build/blocks/post-grid/index.js:1
 msgid "Filter Style"
 msgstr ""
 
@@ -10060,19 +10700,27 @@ msgid "Button SM"
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
-msgid "Badge"
+msgid "Active Button Class"
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
-msgid "Active Color Type"
+msgid "e.g. btn-primary"
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
-msgid "Active Color"
+msgid "Extra classes for the active filter button. Leave empty for the theme default."
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
-msgid "Leave empty to use the theme default."
+msgid "Inactive Button Class"
+msgstr ""
+
+#: build/blocks/post-grid/index.js:1
+msgid "e.g. btn-outline-primary"
+msgstr ""
+
+#: build/blocks/post-grid/index.js:1
+msgid "Extra classes for the non-active filter buttons. Leave empty to use the theme default."
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
@@ -10094,8 +10742,7 @@ msgid "Main"
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
-#: build/blocks/tabulator/index.js:1
-msgid "Display"
+msgid "Title / Subtitle / Paragraph"
 msgstr ""
 
 #: build/blocks/post-grid/index.js:1
@@ -10108,30 +10755,6 @@ msgstr ""
 
 #: build/blocks/post-grid/index.js:1
 msgid "Adds \"text-inverse\" class to the block wrapper (for dark backgrounds)."
-msgstr ""
-
-#: build/blocks/post-grid/index.js:1
-msgid "Testimonial text"
-msgstr ""
-
-#: build/blocks/post-grid/index.js:1
-msgid "Working hours"
-msgstr ""
-
-#: build/blocks/post-grid/index.js:1
-msgid "0"
-msgstr ""
-
-#: build/blocks/post-grid/index.js:1
-msgid "Filter bar (taxonomy:"
-msgstr ""
-
-#: build/blocks/post-grid/index.js:1
-msgid "— visible on frontend only."
-msgstr ""
-
-#: build/blocks/post-grid/index.js:1
-msgid "No posts found. Please select a post type and ensure there are published posts."
 msgstr ""
 
 #: build/blocks/search/index.js:1
@@ -10156,10 +10779,6 @@ msgstr ""
 
 #: build/blocks/search/index.js:1
 msgid "Leave empty to use “Type keyword” (translatable in Loco)."
-msgstr ""
-
-#: build/blocks/search/index.js:1
-msgid "Post type to search in (theme and active theme CPT)."
 msgstr ""
 
 #: build/blocks/search/index.js:1
@@ -10224,10 +10843,6 @@ msgstr ""
 
 #: build/blocks/section/index.js:1
 msgid "Upper"
-msgstr ""
-
-#: build/blocks/section/index.js:1
-msgid "Down"
 msgstr ""
 
 #: build/blocks/section/index.js:1
@@ -10383,6 +10998,14 @@ msgid "Spacer"
 msgstr ""
 
 #: build/blocks/submit-button/index.js:1
+msgid "Use custom classes"
+msgstr ""
+
+#: build/blocks/submit-button/index.js:1
+msgid "Off: style controls like the Button block. On: free-text Bootstrap classes."
+msgstr ""
+
+#: build/blocks/submit-button/index.js:1
 msgid "Bootstrap classes: btn btn-primary"
 msgstr ""
 
@@ -10464,6 +11087,79 @@ msgstr ""
 
 #: build/blocks/swiper/index.js:1
 msgid "Swiper ID"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+#: build/blocks/wc-filter-panel/index.js:1
+msgid "Pill"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Segmented"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "New item"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Add item"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Switcher Settings"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Active item"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Match current page"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Fixed"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Match current page — the item whose URL matches the page being viewed is highlighted."
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Fallback item"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Highlighted"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Used when no URL matches the current page."
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Switcher"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "Segmented link switcher: two or more links where the one matching the current page is highlighted."
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "switcher"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "toggle"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "segmented"
+msgstr ""
+
+#: build/blocks/switcher/index.js:1
+msgid "pills"
 msgstr ""
 
 #: build/blocks/tab-panel/index.js:1
@@ -10597,7 +11293,15 @@ msgid "Hide the <thead> row on the frontend."
 msgstr ""
 
 #: build/blocks/tables/index.js:1
-msgid "Header style"
+msgid "Header background"
+msgstr ""
+
+#: build/blocks/tables/index.js:1
+msgid "Header text color"
+msgstr ""
+
+#: build/blocks/tables/index.js:1
+msgid "— Auto —"
 msgstr ""
 
 #: build/blocks/tables/index.js:1
@@ -11120,10 +11824,6 @@ msgstr ""
 
 #: build/blocks/wc-filter-panel/index.js:1
 msgid "Логотипы (свотчи)"
-msgstr ""
-
-#: build/blocks/wc-filter-panel/index.js:1
-msgid "Pill"
 msgstr ""
 
 #: build/blocks/wc-filter-panel/index.js:1
@@ -11669,6 +12369,10 @@ msgid "Offices from CPT"
 msgstr ""
 
 #: build/blocks/yandex-map-v3/index.js:1
+msgid "Buildings from CPT (mkd_object)"
+msgstr ""
+
+#: build/blocks/yandex-map-v3/index.js:1
 #: build/blocks/yandex-map/index.js:1
 msgid "Custom Markers"
 msgstr ""
@@ -11717,6 +12421,14 @@ msgstr ""
 #: build/blocks/yandex-map-v3/index.js:1
 #: build/blocks/yandex-map/index.js:1
 msgid "Offices Query"
+msgstr ""
+
+#: build/blocks/yandex-map-v3/index.js:1
+msgid "Buildings Query"
+msgstr ""
+
+#: build/blocks/yandex-map-v3/index.js:1
+msgid "All published buildings (mkd_object) are shown. Ordering: by title."
 msgstr ""
 
 #: build/blocks/yandex-map-v3/index.js:1
@@ -11782,6 +12494,14 @@ msgid "Show Sidebar"
 msgstr ""
 
 #: build/blocks/yandex-map-v3/index.js:1
+msgid "Sidebar Design"
+msgstr ""
+
+#: build/blocks/yandex-map-v3/index.js:1
+msgid "Compact"
+msgstr ""
+
+#: build/blocks/yandex-map-v3/index.js:1
 #: build/blocks/yandex-map/index.js:1
 msgid "Sidebar Title"
 msgstr ""
@@ -11808,6 +12528,14 @@ msgstr ""
 #: build/blocks/yandex-map-v3/index.js:1
 #: build/blocks/yandex-map/index.js:1
 msgid "Sidebar Item Fields"
+msgstr ""
+
+#: build/blocks/yandex-map-v3/index.js:1
+msgid "Show Landmark"
+msgstr ""
+
+#: build/blocks/yandex-map-v3/index.js:1
+msgid "Show Office Status"
 msgstr ""
 
 #: build/blocks/yandex-map-v3/index.js:1
@@ -11978,6 +12706,7 @@ msgid "faq"
 msgstr ""
 
 #: build/blocks/accordion/block.json
+#: build/blocks/switcher/block.json
 #: build/blocks/tabs/block.json
 msgctxt "block keyword"
 msgid "tabs"
@@ -12394,6 +13123,7 @@ msgid "numbers"
 msgstr ""
 
 #: build/blocks/counters/block.json
+#: build/blocks/grid-designer/block.json
 #: build/blocks/grid-layout/block.json
 #: build/blocks/post-grid/block.json
 msgctxt "block keyword"
@@ -12587,6 +13317,38 @@ msgctxt "block description"
 msgid "Создавайте контактные формы с разными типами полей"
 msgstr ""
 
+#: build/blocks/grid-designer/block.json
+msgctxt "block title"
+msgid "Grid Designer"
+msgstr ""
+
+#: build/blocks/grid-designer/block.json
+msgctxt "block description"
+msgid "CSS Grid container with a visual drag-to-position designer for placing cells."
+msgstr ""
+
+#: build/blocks/grid-designer/block.json
+msgctxt "block keyword"
+msgid "designer"
+msgstr ""
+
+#: build/blocks/grid-designer/block.json
+#: build/blocks/grid-layout/block.json
+msgctxt "block keyword"
+msgid "layout"
+msgstr ""
+
+#: build/blocks/grid-designer/block.json
+#: build/blocks/grid-layout/block.json
+msgctxt "block keyword"
+msgid "css grid"
+msgstr ""
+
+#: build/blocks/grid-designer/block.json
+msgctxt "block keyword"
+msgid "bento"
+msgstr ""
+
 #: build/blocks/grid-item/block.json
 msgctxt "block title"
 msgid "Grid Item"
@@ -12605,16 +13367,6 @@ msgstr ""
 #: build/blocks/grid-layout/block.json
 msgctxt "block description"
 msgid "CSS Grid container with responsive columns, rows, gap and alignment."
-msgstr ""
-
-#: build/blocks/grid-layout/block.json
-msgctxt "block keyword"
-msgid "layout"
-msgstr ""
-
-#: build/blocks/grid-layout/block.json
-msgctxt "block keyword"
-msgid "css grid"
 msgstr ""
 
 #: build/blocks/group-button/block.json
@@ -13112,6 +13864,36 @@ msgstr ""
 #: build/blocks/swiper/block.json
 msgctxt "block keyword"
 msgid "slides"
+msgstr ""
+
+#: build/blocks/switcher/block.json
+msgctxt "block title"
+msgid "Switcher"
+msgstr ""
+
+#: build/blocks/switcher/block.json
+msgctxt "block description"
+msgid "Segmented link switcher: two or more links where the one matching the current page is highlighted."
+msgstr ""
+
+#: build/blocks/switcher/block.json
+msgctxt "block keyword"
+msgid "switcher"
+msgstr ""
+
+#: build/blocks/switcher/block.json
+msgctxt "block keyword"
+msgid "toggle"
+msgstr ""
+
+#: build/blocks/switcher/block.json
+msgctxt "block keyword"
+msgid "segmented"
+msgstr ""
+
+#: build/blocks/switcher/block.json
+msgctxt "block keyword"
+msgid "pills"
 msgstr ""
 
 #: build/blocks/tab-panel/block.json

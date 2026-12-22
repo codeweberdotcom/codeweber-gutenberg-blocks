@@ -23,25 +23,25 @@
 if (!defined('ABSPATH')) {
 	exit;
 }
-$navbar_other_class = $center_nav ? 'navbar-other w-100 d-flex ms-auto' : 'navbar-other ms-lg-4';
+$navbar_other_class = $center_nav ? 'navbar-other w-100 d-flex ms-auto' : 'navbar-other ms-' . $cw_bp . '-4';
 $walker = class_exists('WP_Bootstrap_Navwalker') ? new WP_Bootstrap_Navwalker() : null;
 $logo_fn = function_exists('get_custom_logo_type') ? 'get_custom_logo_type' : null;
 $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' . esc_html(get_bloginfo('name')) . '</span>';
 ?>
 <header class="<?php echo esc_attr($wrapper_class); ?>"<?php if (!empty($block_id_attr)) { echo ' id="' . esc_attr($block_id_attr) . '"'; } ?>>
-	<nav class="navbar navbar-expand-lg classic <?php echo esc_attr($nav_class); ?>">
-		<div class="container flex-lg-row flex-nowrap align-items-center">
+	<nav class="navbar navbar-expand-<?php echo esc_attr($cw_bp); ?> classic <?php echo esc_attr($nav_class); ?>">
+		<div class="container flex-<?php echo esc_attr($cw_bp); ?>-row flex-nowrap align-items-center">
 			<div class="<?php echo esc_attr($logo_brand_class); ?>">
 				<a href="<?php echo esc_url($home_link); ?>"><?php echo $logo_fn ? $logo_fn($logo_variant) : $logo_fb; ?></a><?php if (!empty($logo_custom_html)) { echo wp_kses_post($logo_custom_html); } ?>
 				<?php if (is_active_sidebar('header-widget-1')) { dynamic_sidebar('header-widget-1'); } ?>
 			</div>
 			<div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start <?php echo esc_attr($offcanvas_class); ?>">
-				<div class="offcanvas-header d-lg-none">
+				<div class="offcanvas-header d-<?php echo esc_attr($cw_bp); ?>-none">
 					<a href="<?php echo esc_url($home_link); ?>"><?php echo $logo_fn ? $logo_fn($logo_mobile) : $logo_fb; ?></a>
 					<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
 				</div>
-				<div class="offcanvas-body ms-lg-auto d-flex flex-column h-100">
-					<div class="d-none d-lg-flex align-items-center">
+				<div class="offcanvas-body ms-<?php echo esc_attr($cw_bp); ?>-auto d-flex flex-column h-100">
+					<div class="d-none d-<?php echo esc_attr($cw_bp); ?>-flex align-items-center">
 					<?php
 					wp_nav_menu([
 						'menu' => $menu_obj,
@@ -62,7 +62,7 @@ $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' .
 							'theme_location'  => $menu_loc,
 							'depth'           => $menu_depth,
 							'container'       => 'nav',
-							'container_class' => 'navbar-vertical menu-collapse-nav d-lg-none ' . $_collapse_theme,
+							'container_class' => 'navbar-vertical menu-collapse-nav d-' . $cw_bp . '-none ' . $_collapse_theme,
 							'container_id'    => 'offcanvas-collapse-nav',
 							'menu_class'      => 'navbar-nav',
 							'walker'          => new CodeWeber_Menu_Collapse_Walker(),
@@ -72,7 +72,7 @@ $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' .
 					endif;
 					?>
 					<?php if (!empty($offcanvas_info_in_nav_html)) { ?>
-					<div class="offcanvas-footer d-lg-none">
+					<div class="offcanvas-footer d-<?php echo esc_attr($cw_bp); ?>-none">
 						<div><?php echo $offcanvas_info_in_nav_html; ?></div>
 					</div>
 					<?php } ?>
@@ -88,7 +88,7 @@ $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' .
 					<?php } elseif (!empty($navbar_other_inner_blocks)) { ?>
 						<?php echo $navbar_other_inner_blocks; ?>
 					<?php } ?>
-					<li class="nav-item d-lg-none">
+					<li class="nav-item d-<?php echo esc_attr($cw_bp); ?>-none">
 						<button class="hamburger offcanvas-nav-btn" aria-label="<?php esc_attr_e('Menu', 'codeweber-gutenberg-blocks'); ?>"><span></span></button>
 					</li>
 				</ul>

@@ -129,6 +129,7 @@ export const NavbarSidebar = ({ attributes, setAttributes }) => {
 		logoColor,
 		centerBarTheme,
 		mobileOffcanvasTheme,
+		mobileBreakpoint,
 		mobileMenuElements = [],
 		mobileMenuOffcanvasTheme,
 		mobileMenuSocialType,
@@ -400,6 +401,18 @@ export const NavbarSidebar = ({ attributes, setAttributes }) => {
 
 					{tab.name === 'mobile' && (
 						<PanelBody title={__('Mobile', 'codeweber-gutenberg-blocks')} initialOpen={true}>
+							<SelectControl
+								label={__('Mobile menu breakpoint', 'codeweber-gutenberg-blocks')}
+								value={mobileBreakpoint || ''}
+								options={[
+									{ value: '', label: __('As in theme settings', 'codeweber-gutenberg-blocks') },
+									{ value: 'lg', label: __('992px (lg)', 'codeweber-gutenberg-blocks') },
+									{ value: 'xl', label: __('1200px (xl)', 'codeweber-gutenberg-blocks') },
+									{ value: 'xxl', label: __('1400px (xxl)', 'codeweber-gutenberg-blocks') },
+								]}
+								onChange={(v) => setAttributes({ mobileBreakpoint: v || '' })}
+								help={__('Below this screen width the menu collapses into the hamburger button.', 'codeweber-gutenberg-blocks')}
+							/>
 							<p style={{ marginBottom: 12, fontSize: 12, color: '#555' }}>
 								{__('Choose which elements to show in the mobile offcanvas panel. If none are enabled here, the panel uses the first Header Widget "Offcanvas Info" config.', 'codeweber-gutenberg-blocks')}
 							</p>

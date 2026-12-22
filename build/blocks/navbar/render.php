@@ -3,6 +3,8 @@
  * Navbar Block - Server-side render
  *
  * Standalone templates (no Redux). Logo from theme only.
+ * Mobile menu breakpoint: block attribute, otherwise the theme setting via
+ * codeweber_header_breakpoint() (Redux "Mobile Menu Breakpoint").
  *
  * @package CodeWeber Gutenberg Blocks
  *
@@ -54,6 +56,12 @@ $logo_color_attr    = isset($attributes['logoColor']) ? $attributes['logoColor']
 $center_bar_attr    = isset($attributes['centerBarTheme']) ? $attributes['centerBarTheme'] : 'auto';
 $offcanvas_theme = isset($attributes['mobileOffcanvasTheme']) && in_array($attributes['mobileOffcanvasTheme'], ['light', 'dark'], true)
 	? $attributes['mobileOffcanvasTheme'] : 'light';
+// Breakpoint below which the menu collapses into the hamburger (offcanvas):
+// block attribute, otherwise the theme setting (Redux "Mobile Menu Breakpoint"), otherwise lg.
+$cw_bp = isset($attributes['mobileBreakpoint']) ? $attributes['mobileBreakpoint'] : '';
+if (!in_array($cw_bp, ['lg', 'xl', 'xxl'], true)) {
+	$cw_bp = function_exists('codeweber_header_breakpoint') ? codeweber_header_breakpoint() : 'lg';
+}
 $sticky_navbar   = !empty($attributes['stickyNavbar']);
 $transparent_on_top = !empty($attributes['transparentOnTop']);
 $wrapper_class_attr = isset($attributes['wrapperClass']) ? trim($attributes['wrapperClass']) : '';

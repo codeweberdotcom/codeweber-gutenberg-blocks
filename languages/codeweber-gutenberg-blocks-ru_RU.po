@@ -10217,3 +10217,15 @@ msgstr ""
 msgctxt "block title"
 msgid "Opening Hours"
 msgstr "Часы работы"
+
+#: src/blocks/navbar/sidebar.js
+msgid "Mobile menu breakpoint"
+msgstr "Ширина переключения на мобильное меню"
+
+#: src/blocks/navbar/sidebar.js
+msgid "As in theme settings"
+msgstr "Как в настройках темы"
+
+#: src/blocks/navbar/sidebar.js
+msgid "Below this screen width the menu collapses into the hamburger button."
+msgstr "Ниже этой ширины экрана меню сворачивается в кнопку-гамбургер."

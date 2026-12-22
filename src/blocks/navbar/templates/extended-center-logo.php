@@ -30,9 +30,9 @@ $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' .
 $btn_close_class = (isset($offcanvas_class) && strpos($offcanvas_class, 'dark') !== false) ? 'btn-close btn-close-white' : 'btn-close';
 ?>
 <header class="<?php echo esc_attr($wrapper_class); ?>"<?php if (!empty($block_id_attr)) { echo ' id="' . esc_attr($block_id_attr) . '"'; } ?>>
-	<nav class="navbar navbar-expand-lg extended extended-alt <?php echo esc_attr($nav_class); ?><?php if (!empty($header_bg_class)) { echo ' ' . esc_attr($header_bg_class); } ?>">
-		<div class="container flex-lg-column">
-			<div class="topbar d-flex flex-row justify-content-lg-center align-items-center">
+	<nav class="navbar navbar-expand-<?php echo esc_attr($cw_bp); ?> extended extended-alt <?php echo esc_attr($nav_class); ?><?php if (!empty($header_bg_class)) { echo ' ' . esc_attr($header_bg_class); } ?>">
+		<div class="container flex-<?php echo esc_attr($cw_bp); ?>-column">
+			<div class="topbar d-flex flex-row justify-content-<?php echo esc_attr($cw_bp); ?>-center align-items-center">
 				<div class="<?php echo esc_attr($logo_brand_class); ?>">
 					<a href="<?php echo esc_url($home_link); ?>"><?php echo $logo_fn ? $logo_fn($logo_variant) : $logo_fb; ?></a><?php if (!empty($logo_custom_html)) { echo wp_kses_post($logo_custom_html); } ?>
 				</div>
@@ -40,15 +40,15 @@ $btn_close_class = (isset($offcanvas_class) && strpos($offcanvas_class, 'dark') 
 			</div>
 			<!-- /.topbar -->
 			<div class="navbar-collapse-wrapper <?php echo esc_attr($extended_bar_class); ?> d-flex flex-row align-items-center justify-content-between">
-				<div class="navbar-other w-100 d-none d-lg-block"><?php if (!empty($navbar_social_html)) { echo $navbar_social_html; } ?></div>
+				<div class="navbar-other w-100 d-none d-<?php echo esc_attr($cw_bp); ?>-block"><?php if (!empty($navbar_social_html)) { echo $navbar_social_html; } ?></div>
 				<!-- /.navbar-other -->
 				<div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start <?php echo esc_attr($offcanvas_class); ?>">
-					<div class="offcanvas-header d-lg-none">
+					<div class="offcanvas-header d-<?php echo esc_attr($cw_bp); ?>-none">
 						<a href="<?php echo esc_url($home_link); ?>"><?php echo $logo_fn ? $logo_fn($logo_mobile) : $logo_fb; ?></a>
 						<button type="button" class="<?php echo esc_attr($btn_close_class); ?>" data-bs-dismiss="offcanvas" aria-label="<?php esc_attr_e('Close', 'codeweber-gutenberg-blocks'); ?>"></button>
 					</div>
 					<div class="offcanvas-body d-flex flex-column h-100">
-						<div class="d-none d-lg-flex align-items-center">
+						<div class="d-none d-<?php echo esc_attr($cw_bp); ?>-flex align-items-center">
 						<?php
 						wp_nav_menu([
 							'menu' => $menu_obj,
@@ -69,7 +69,7 @@ $btn_close_class = (isset($offcanvas_class) && strpos($offcanvas_class, 'dark') 
 								'theme_location'  => $menu_loc,
 								'depth'           => $menu_depth,
 								'container'       => 'nav',
-								'container_class' => 'navbar-vertical menu-collapse-nav d-lg-none ' . $_collapse_theme,
+								'container_class' => 'navbar-vertical menu-collapse-nav d-' . $cw_bp . '-none ' . $_collapse_theme,
 								'container_id'    => 'offcanvas-collapse-nav',
 								'menu_class'      => 'navbar-nav',
 								'walker'          => new CodeWeber_Menu_Collapse_Walker(),
@@ -79,7 +79,7 @@ $btn_close_class = (isset($offcanvas_class) && strpos($offcanvas_class, 'dark') 
 						endif;
 						?>
 						<?php if (!empty($offcanvas_info_in_nav_html)) { ?>
-						<div class="offcanvas-footer d-lg-none">
+						<div class="offcanvas-footer d-<?php echo esc_attr($cw_bp); ?>-none">
 							<div><?php echo $offcanvas_info_in_nav_html; ?></div>
 						</div>
 						<?php } ?>
@@ -95,7 +95,7 @@ $btn_close_class = (isset($offcanvas_class) && strpos($offcanvas_class, 'dark') 
 						<?php } elseif (!empty($navbar_other_inner_blocks)) { ?>
 							<?php echo $navbar_other_inner_blocks; ?>
 						<?php } ?>
-						<li class="nav-item d-lg-none">
+						<li class="nav-item d-<?php echo esc_attr($cw_bp); ?>-none">
 							<button class="hamburger offcanvas-nav-btn" aria-label="<?php esc_attr_e('Menu', 'codeweber-gutenberg-blocks'); ?>"><span></span></button>
 						</li>
 					</ul>

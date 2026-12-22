@@ -25,16 +25,16 @@ $logo_fn = function_exists('get_custom_logo_type') ? 'get_custom_logo_type' : nu
 $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' . esc_html(get_bloginfo('name')) . '</span>';
 ?>
 <header class="<?php echo esc_attr($wrapper_class); ?>"<?php if (!empty($block_id_attr)) { echo ' id="' . esc_attr($block_id_attr) . '"'; } ?>>
-	<nav class="navbar navbar-expand-lg center-logo <?php echo esc_attr($nav_class); ?>">
+	<nav class="navbar navbar-expand-<?php echo esc_attr($cw_bp); ?> center-logo <?php echo esc_attr($nav_class); ?>">
 		<div class="container justify-content-between align-items-center">
-			<div class="d-flex flex-row w-100 justify-content-between align-items-center d-lg-none">
+			<div class="d-flex flex-row w-100 justify-content-between align-items-center d-<?php echo esc_attr($cw_bp); ?>-none">
 				<div class="<?php echo esc_attr($logo_brand_class); ?>">
 					<a href="<?php echo esc_url($home_link); ?>"><?php echo $logo_fn ? $logo_fn($logo_variant) : $logo_fb; ?></a><?php if (!empty($logo_custom_html)) { echo wp_kses_post($logo_custom_html); } ?>
 					<?php if (is_active_sidebar('header-widget-1')) { dynamic_sidebar('header-widget-1'); } ?>
 				</div>
 				<div class="navbar-other ms-auto">
 					<ul class="navbar-nav flex-row align-items-center">
-						<li class="nav-item d-lg-none">
+						<li class="nav-item d-<?php echo esc_attr($cw_bp); ?>-none">
 							<button class="hamburger offcanvas-nav-btn" aria-label="<?php esc_attr_e('Menu', 'codeweber-gutenberg-blocks'); ?>"><span></span></button>
 						</li>
 					</ul>
@@ -43,20 +43,20 @@ $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' .
 			<div class="navbar-collapse-wrapper d-flex flex-row align-items-center w-100">
 				<div class="navbar-collapse-inner d-flex flex-row align-items-center w-100 mt-0">
 					<div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start <?php echo esc_attr($offcanvas_class); ?>">
-						<div class="offcanvas-header mx-lg-auto order-0 order-lg-1 d-lg-flex px-lg-15">
+						<div class="offcanvas-header mx-<?php echo esc_attr($cw_bp); ?>-auto order-0 order-<?php echo esc_attr($cw_bp); ?>-1 d-<?php echo esc_attr($cw_bp); ?>-flex px-<?php echo esc_attr($cw_bp); ?>-15">
 							<a href="<?php echo esc_url($home_link); ?>"><?php echo $logo_fn ? $logo_fn($logo_variant) : $logo_fb; ?></a>
 							<?php if (is_active_sidebar('header-widget-1')) { dynamic_sidebar('header-widget-1'); } ?>
-							<button type="button" class="btn-close d-lg-none" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+							<button type="button" class="btn-close d-<?php echo esc_attr($cw_bp); ?>-none" data-bs-dismiss="offcanvas" aria-label="Close"></button>
 						</div>
-						<div class="w-100 order-1 order-lg-0 d-lg-flex offcanvas-body">
-							<div class="d-none d-lg-flex align-items-center">
+						<div class="w-100 order-1 order-<?php echo esc_attr($cw_bp); ?>-0 d-<?php echo esc_attr($cw_bp); ?>-flex offcanvas-body">
+							<div class="d-none d-<?php echo esc_attr($cw_bp); ?>-flex align-items-center">
 							<?php
 							wp_nav_menu([
 								'menu' => $menu_obj,
 								'theme_location' => $menu_loc,
 								'depth'          => $menu_depth,
 								'container'      => '',
-								'menu_class'     => 'navbar-nav ms-lg-auto',
+								'menu_class'     => 'navbar-nav ms-' . $cw_bp . '-auto',
 								'fallback_cb'    => $walker ? 'WP_Bootstrap_Navwalker::fallback' : 'wp_page_menu',
 								'walker'         => $walker,
 							]);
@@ -70,7 +70,7 @@ $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' .
 									'theme_location'  => $menu_loc,
 									'depth'           => $menu_depth,
 									'container'       => 'nav',
-									'container_class' => 'navbar-vertical menu-collapse-nav d-lg-none ' . $_collapse_theme,
+									'container_class' => 'navbar-vertical menu-collapse-nav d-' . $cw_bp . '-none ' . $_collapse_theme,
 									'container_id'    => 'offcanvas-collapse-nav-left',
 									'menu_class'      => 'navbar-nav',
 									'walker'          => new CodeWeber_Menu_Collapse_Walker(),
@@ -80,15 +80,15 @@ $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' .
 							endif;
 							?>
 						</div>
-						<div class="w-100 order-3 order-lg-2 d-lg-flex offcanvas-body">
-							<div class="d-none d-lg-flex align-items-center">
+						<div class="w-100 order-3 order-<?php echo esc_attr($cw_bp); ?>-2 d-<?php echo esc_attr($cw_bp); ?>-flex offcanvas-body">
+							<div class="d-none d-<?php echo esc_attr($cw_bp); ?>-flex align-items-center">
 							<?php
 							wp_nav_menu([
 								'menu' => $menu_obj1,
 								'theme_location' => $menu_loc1,
 								'depth'          => $menu_depth,
 								'container'      => '',
-								'menu_class'     => 'navbar-nav me-lg-auto',
+								'menu_class'     => 'navbar-nav me-' . $cw_bp . '-auto',
 								'fallback_cb'    => $walker ? 'WP_Bootstrap_Navwalker::fallback' : 'wp_page_menu',
 								'walker'         => $walker,
 							]);
@@ -102,7 +102,7 @@ $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' .
 									'theme_location'  => $menu_loc1,
 									'depth'           => $menu_depth,
 									'container'       => 'nav',
-									'container_class' => 'navbar-vertical menu-collapse-nav d-lg-none ' . $_collapse_theme,
+									'container_class' => 'navbar-vertical menu-collapse-nav d-' . $cw_bp . '-none ' . $_collapse_theme,
 									'container_id'    => 'offcanvas-collapse-nav-right',
 									'menu_class'      => 'navbar-nav',
 									'walker'          => new CodeWeber_Menu_Collapse_Walker(),
@@ -112,7 +112,7 @@ $logo_fb = has_custom_logo() ? get_custom_logo() : '<span class="site-title">' .
 							endif;
 							?>
 						</div>
-						<div class="offcanvas-body order-4 mt-auto d-lg-none">
+						<div class="offcanvas-body order-4 mt-auto d-<?php echo esc_attr($cw_bp); ?>-none">
 							<?php if (!empty($offcanvas_info_in_nav_html)) { ?>
 							<div class="offcanvas-footer">
 								<div><?php echo $offcanvas_info_in_nav_html; ?></div>

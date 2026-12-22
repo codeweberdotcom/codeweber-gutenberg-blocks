@@ -71,6 +71,10 @@
       "type": "string",
       "default": "light"
     },
+    "mobileBreakpoint": {
+      "type": "string",
+      "default": ""
+    },
     "stickyNavbar": {
       "type": "boolean",
       "default": false

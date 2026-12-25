@@ -615,6 +615,10 @@
       "type": "object",
       "default": {}
     },
+    "hierarchyMode": {
+      "type": "string",
+      "default": ""
+    },
     "manualMode": {
       "type": "boolean",
       "default": false

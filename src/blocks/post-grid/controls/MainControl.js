@@ -912,7 +912,6 @@ export const MainControl = ( { attributes, setAttributes } ) => {
 		manualMode = false,
 		manualPosts = [],
 		manualItems = [],
-		hierarchyMode = '',
 		sourceType = 'post',
 		manualTermMode = false,
 		manualTermItems = [],
@@ -1015,26 +1014,6 @@ export const MainControl = ( { attributes, setAttributes } ) => {
 							onTaxonomyChange={ ( value ) =>
 								setAttributes( { selectedTaxonomies: value } )
 							}
-						/>
-					) }
-
-					{ ! manualMode && (
-						<SelectControl
-							label={ __( 'Hierarchy', 'codeweber-gutenberg-blocks' ) }
-							value={ hierarchyMode }
-							options={ [
-								{ label: __( 'Any page', 'codeweber-gutenberg-blocks' ), value: '' },
-								{ label: __( 'Children of the current page', 'codeweber-gutenberg-blocks' ), value: 'children' },
-								{ label: __( 'Siblings (same parent as the current page)', 'codeweber-gutenberg-blocks' ), value: 'siblings' },
-							] }
-							onChange={ ( value ) =>
-								setAttributes( { hierarchyMode: value } )
-							}
-							help={ __(
-								'For hierarchical post types (pages, services). Load More is off in this mode.',
-								'codeweber-gutenberg-blocks'
-							) }
-							__nextHasNoMarginBottom
 						/>
 					) }
 

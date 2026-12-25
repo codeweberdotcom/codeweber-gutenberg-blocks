@@ -521,28 +521,6 @@ if ( $source_type !== 'taxonomy' ) :
 			$runtime_selected_taxonomies[ $filter_taxonomy ] = [ $filter_active_term ];
 		}
 
-		// Hierarchy: limit the query to the children / siblings of the page being viewed.
-		// Works for hierarchical post types (pages, services); Load More is not
-		// supported in this mode because the extra pages are fetched without the page context.
-		$hierarchy_mode = isset( $attributes['hierarchyMode'] ) ? $attributes['hierarchyMode'] : '';
-		if ( 'children' === $hierarchy_mode || 'siblings' === $hierarchy_mode ) {
-			$cwgb_current_id = is_singular() ? (int) get_queried_object_id() : (int) get_the_ID();
-			$cwgb_parent_id  = 0;
-			if ( $cwgb_current_id ) {
-				$cwgb_parent_id = ( 'children' === $hierarchy_mode )
-					? $cwgb_current_id
-					: (int) wp_get_post_parent_id( $cwgb_current_id );
-			}
-			if ( $cwgb_parent_id > 0 ) {
-				$args['post_parent'] = $cwgb_parent_id;
-			} else {
-				// No page context (or a top-level page for "siblings"): show nothing, not every post.
-				$args['post__in'] = array( 0 );
-			}
-			$load_more_enable = false;
-			$args['posts_per_page'] = $posts_per_page;
-		}
-
 		// Добавляем фильтрацию по таксономиям, если выбраны термины
 		if ( ! empty( $runtime_selected_taxonomies ) && is_array( $runtime_selected_taxonomies ) ) {
 			$tax_query = array( 'relation' => 'AND' );

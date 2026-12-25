@@ -218,8 +218,6 @@ Runtime-фильтр **над** сеткой — AJAX-фильтрация по 
 ### Query
 `postType`, `postsPerPage`, `orderBy`, `order`, `imageSize`, `selectedTaxonomies` (dict: `slug → [term_ids]`).
 
-`hierarchyMode` (`''`/`children`/`siblings`, default `''`) — Posts mode, not manual: limits the query to the children (`children`) or siblings (`siblings`, same parent) of the page being viewed via `post_parent`. Without page context (or a top-level page for `siblings`) the block renders nothing. Load More is forced off in this mode. Use for city/sub-service pages under a hub page (e.g. `services`).
-
 ### Display mode
 `displayMode` (`grid`/`swiper`), `gridType`, `borderRadius`.
 

@@ -10229,3 +10229,11 @@ msgstr "Как в настройках темы"
 #: src/blocks/navbar/sidebar.js
 msgid "Below this screen width the menu collapses into the hamburger button."
 msgstr "Ниже этой ширины экрана меню сворачивается в кнопку-гамбургер."
+
+#: src/blocks/form/edit.js
+msgid "One or more email addresses, separated by commas"
+msgstr "Один или несколько адресов через запятую"
+
+#: src/blocks/form/edit.js
+msgid "Available variables:"
+msgstr "Доступные переменные:"

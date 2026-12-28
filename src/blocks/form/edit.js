@@ -180,6 +180,35 @@ blockClass,
 		);
 	}, [isSavingPost, clientId]);
 
+	// Переменные для темы письма: общие + имена полей этой формы ({phone}, {city}...)
+	const formInnerBlocks = useSelect(
+		(select) => select('core/block-editor').getBlocks(clientId),
+		[clientId]
+	);
+	const subjectVariables = useMemo(() => {
+		const names = [];
+		const walk = (blocks) => {
+			(blocks || []).forEach((block) => {
+				const { fieldName, fieldType } = block.attributes || {};
+				if (
+					block.name === 'codeweber-blocks/form-field' &&
+					fieldName &&
+					fieldType !== 'consents_block' &&
+					!names.includes(fieldName)
+				) {
+					names.push(fieldName);
+				}
+				if (block.innerBlocks?.length) {
+					walk(block.innerBlocks);
+				}
+			});
+		};
+		walk(formInnerBlocks);
+		return ['form_name', 'date', 'time', 'site_name', ...names]
+			.map((name) => `{${name}}`)
+			.join(', ');
+	}, [formInnerBlocks]);
+
 	// Функция для получения шаблона блоков
 	const getTemplateBlocks = () => {
 		// Базовый блок Title для всех форм
@@ -705,7 +734,6 @@ blockClass,
 											'Recipient Email',
 											'codeweber-gutenberg-blocks'
 										)}
-										type="email"
 										value={recipientEmail}
 										onChange={(value) =>
 											setAttributes({
@@ -713,7 +741,7 @@ blockClass,
 											})
 										}
 										help={__(
-											'Email address to receive form submissions',
+											'One or more email addresses, separated by commas',
 											'codeweber-gutenberg-blocks'
 										)}
 										__nextHasNoMarginBottom
@@ -755,6 +783,10 @@ blockClass,
 										onChange={(value) =>
 											setAttributes({ subject: value })
 										}
+										help={`${__(
+											'Available variables:',
+											'codeweber-gutenberg-blocks'
+										)} ${subjectVariables}`}
 										__nextHasNoMarginBottom
 										__next40pxDefaultSize
 									/>

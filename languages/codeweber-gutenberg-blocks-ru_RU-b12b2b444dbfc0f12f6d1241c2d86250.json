@@ -3770,6 +3770,12 @@
       ],
       "Below this screen width the menu collapses into the hamburger button.": [
         "Ниже этой ширины экрана меню сворачивается в кнопку-гамбургер."
+      ],
+      "One or more email addresses, separated by commas": [
+        "Один или несколько адресов через запятую"
+      ],
+      "Available variables:": [
+        "Доступные переменные:"
       ]
     }
   }

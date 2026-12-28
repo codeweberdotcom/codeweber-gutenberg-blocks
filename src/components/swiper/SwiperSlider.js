@@ -107,6 +107,7 @@ export const getSwiperDataAttributes = (config = {}) => {
 		reverse = false,
 		autoplay = false,
 		autoplayTime = 5000,
+		pauseOnHover = false,
 		nav = true,
 		dots = true,
 	} = config;
@@ -164,6 +165,10 @@ export const getSwiperDataAttributes = (config = {}) => {
 	attrs['data-autoplay'] = autoplay ? 'true' : 'false';
 	if (typeof autoplayTime !== 'undefined') {
 		attrs['data-autoplaytime'] = String(autoplayTime);
+	}
+	// Only emitted when on, so existing blocks keep identical markup.
+	if (autoplay && pauseOnHover) {
+		attrs['data-autoplay-pause'] = 'true';
 	}
 
 	// Navigation
@@ -347,6 +352,7 @@ export const getSwiperConfigFromAttributes = (attributes) => {
 		reverse: attributes.swiperReverse,
 		autoplay: attributes.swiperAutoplay,
 		autoplayTime: attributes.swiperAutoplayTime,
+		pauseOnHover: attributes.swiperPauseOnHover,
 		nav: attributes.swiperNav,
 		dots: attributes.swiperDots,
 		containerType: attributes.swiperContainerType,

@@ -39,6 +39,7 @@ $swiperSpeed = isset($attributes['swiperSpeed']) ? (int) $attributes['swiperSpee
 $swiperLoop = isset($attributes['swiperLoop']) ? (bool) $attributes['swiperLoop'] : false;
 $swiperAutoplay = isset($attributes['swiperAutoplay']) ? (bool) $attributes['swiperAutoplay'] : false;
 $swiperAutoplayTime = isset($attributes['swiperAutoplayTime']) ? (int) $attributes['swiperAutoplayTime'] : 5000;
+$swiperPauseOnHover = ! empty($attributes['swiperPauseOnHover']);
 $swiperContainerType = isset($attributes['swiperContainerType']) ? $attributes['swiperContainerType'] : '';
 $swiperItemsAuto = isset($attributes['swiperItemsAuto']) ? (bool) $attributes['swiperItemsAuto'] : false;
 $swiperAutoHeight = isset($attributes['swiperAutoHeight']) ? (bool) $attributes['swiperAutoHeight'] : false;
@@ -139,6 +140,9 @@ $dataAttrs['data-reverse'] = $swiperReverse ? 'true' : 'false';
 $dataAttrs['data-autoplay'] = $swiperAutoplay ? 'true' : 'false';
 if ($swiperAutoplay) {
 	$dataAttrs['data-autoplaytime'] = esc_attr($swiperAutoplayTime);
+	if ($swiperPauseOnHover) {
+		$dataAttrs['data-autoplay-pause'] = 'true';
+	}
 }
 
 // Build wrapper attributes

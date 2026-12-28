@@ -118,6 +118,10 @@
       "type": "boolean",
       "default": false
     },
+    "swiperPauseOnHover": {
+      "type": "boolean",
+      "default": false
+    },
     "swiperAutoplayTime": {
       "type": "number",
       "default": 5000

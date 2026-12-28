@@ -39,6 +39,7 @@ const SwiperSave = ({ attributes }) => {
 		loop: attributes.swiperLoop,
 		autoplay: attributes.swiperAutoplay,
 		autoplayTime: attributes.swiperAutoplayTime,
+		pauseOnHover: attributes.swiperPauseOnHover,
 		containerType: attributes.swiperContainerType,
 		navStyle: attributes.swiperNavStyle,
 		navPosition: attributes.swiperNavPosition,

@@ -10237,3 +10237,11 @@ msgstr "Один или несколько адресов через запят�
 #: src/blocks/form/edit.js
 msgid "Available variables:"
 msgstr "Доступные переменные:"
+
+#: src/blocks/swiper/edit.js
+msgid "Pause on hover"
+msgstr "Пауза при наведении"
+
+#: src/blocks/swiper/edit.js
+msgid "Autoplay stops while the pointer is over the slider."
+msgstr "Автопрокрутка останавливается, пока курсор над слайдером."

@@ -3776,6 +3776,12 @@
       ],
       "Available variables:": [
         "Доступные переменные:"
+      ],
+      "Pause on hover": [
+        "Пауза при наведении"
+      ],
+      "Autoplay stops while the pointer is over the slider.": [
+        "Автопрокрутка останавливается, пока курсор над слайдером."
       ]
     }
   }

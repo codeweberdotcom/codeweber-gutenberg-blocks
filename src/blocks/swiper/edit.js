@@ -52,6 +52,7 @@ const SwiperEdit = ({ attributes, setAttributes, clientId }) => {
 		swiperLoop,
 		swiperAutoplay,
 		swiperAutoplayTime,
+		swiperPauseOnHover,
 		swiperContainerType,
 		swiperItemsAuto,
 		swiperAutoHeight,
@@ -497,6 +498,21 @@ const SwiperEdit = ({ attributes, setAttributes, clientId }) => {
 								checked={swiperReverse}
 								onChange={(value) =>
 									setAttributes({ swiperReverse: value })
+								}
+							/>
+
+							<ToggleControl
+								label={__(
+									'Pause on hover',
+									'codeweber-gutenberg-blocks'
+								)}
+								help={__(
+									'Autoplay stops while the pointer is over the slider.',
+									'codeweber-gutenberg-blocks'
+								)}
+								checked={swiperPauseOnHover}
+								onChange={(value) =>
+									setAttributes({ swiperPauseOnHover: value })
 								}
 							/>
 						</>

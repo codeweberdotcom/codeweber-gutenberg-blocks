@@ -91,7 +91,7 @@ Legend: `S` = static (JS save) | `D` = dynamic (PHP render.php)
 | Block | Type | Description |
 |-------|------|-------------|
 | `form` | D | Form container (CodeWeber Forms integration) |
-| `form-field` | D | Form field: text, email, phone (mask / useThemeMask), file (FilePond), select, rating, consents_block, etc. |
+| `form-field` | D | Form field: text, email, phone (mask / useThemeMask), file (FilePond), select, rating, consents_block, etc. Select/radio/checkbox options with an empty `value` submit their label (`render.php` and `save.js` use the same rule). |
 | `submit-button` | S | Form submit button |
 | `button` | S | Button with many types: solid, outline, social, circle, video |
 

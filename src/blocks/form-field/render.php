@@ -252,7 +252,8 @@ if ($field_type === 'select') {
                 if (!empty($attributes['options']) && is_array($attributes['options'])) {
                     foreach ($attributes['options'] as $opt) {
                         $opt_label = $opt['label'] ?? '';
-                        $opt_value = $opt['value'] ?? $opt_label;
+                        // Empty value falls back to the label, same as save.js (opt.value || opt.label).
+                        $opt_value = (isset($opt['value']) && $opt['value'] !== '') ? $opt['value'] : $opt_label;
                         ?>
                         <option value="<?php echo esc_attr($opt_value); ?>">
                             <?php echo esc_html($opt_label); ?>

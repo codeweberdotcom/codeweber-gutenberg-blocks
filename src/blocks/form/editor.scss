@@ -83,6 +83,13 @@ $gutter-scale: (
 	min-height: 1px;
 }
 
+// Заголовок формы — на всю строку, как на фронте (там он перед формой)
+.form-fields-preview.row > .block-editor-inner-blocks > .block-editor-block-list__layout > .block-editor-block-list__block[data-type="codeweber-gutenberg-blocks/heading-subtitle"] {
+	flex: 0 0 100% !important;
+	max-width: 100% !important;
+	width: 100% !important;
+}
+
 // Применяем gutter классы для разных breakpoints
 @each $breakpoint, $min-width in $grid-breakpoints {
 	$infix: if($breakpoint == '', '', '-#{$breakpoint}');

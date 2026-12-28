@@ -204,7 +204,7 @@ blockClass,
 			});
 		};
 		walk(formInnerBlocks);
-		return ['form_name', 'date', 'time', 'site_name', ...names]
+		return ['form_name', 'page_title', 'page_url', 'date', 'time', 'site_name', ...names]
 			.map((name) => `{${name}}`)
 			.join(', ');
 	}, [formInnerBlocks]);
